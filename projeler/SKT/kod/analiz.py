@@ -50,7 +50,7 @@ def xrd_fig(urun,yas,anahtarlar,dosya,baslik):
     for j,(t,l) in enumerate(sorted(FAZ)):
         ax.axvline(t,color='#c3c2b7',lw=0.4,ls=':',zorder=0)
         ax.text(t,1.005+0.035*(j%2),l,fontsize=6,ha='center',va='bottom',color='#52514e',transform=ax.get_xaxis_transform())
-    ax.set_xlabel('2θ (°, Cu Kα; numune yüksekliği kayması düzeltilmiş)'); ax.set_ylabel('Şiddet (k.b., kaydırılmış)'); ax.set_yticks([])
+    ax.set_xlabel('2θ (°, Cu Kα)'); ax.set_ylabel('Şiddet (k.b.)'); ax.set_yticks([])
     pass  # başlık Word'deki şekil altyazısında
     for j,(a,b,ad) in enumerate([(8.2,12.2,'Etrenjit / AFm / alçı'),(17.4,18.7,'Portlandit (001)'),(31.6,33.0,'Alit / belit')]):
         az=fig.add_subplot(gs[1,j])

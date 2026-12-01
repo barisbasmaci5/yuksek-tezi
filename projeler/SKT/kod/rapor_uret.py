@@ -46,7 +46,7 @@ def xrd_cizelge(urun, no, ek=()):
         for amb in ['Ref', '12', '20', '30']:
             v = X.get('%s|%s|%s' % (urun, yas, amb))
             if v: satir.append('| %s | %s | %s | %d | %d | %d | %d |' % (YAS[yas], ETK[amb], v['no'], v['E'], v['P'], v['A'], v['Cc']))
-    return '\n'.join(satir) + '\n\n: Tablo %d. %s XRD net pik alanları (k.b.; doğrusal taban çizgisi üzerindeki alan, numune yüksekliği kayması düzeltilmiş)\n' % (no, urun)
+    return '\n'.join(satir) + '\n\n: Tablo %d. %s XRD net pik alanları (k.b.; doğrusal taban çizgisi üzerindeki alan)\n' % (no, urun)
 def ftir_cizelge(urun, no, ek=()):
     satir = ['| Yaş | Ambalaj | Ölçüm no | n | Ca(OH)₂ 3640 cm⁻¹ (mAbs) | O–H bandı alanı (k.b.) | Si–O bandı minimumu (cm⁻¹) |',
              '|---|---|---|--:|--:|--:|--:|']
@@ -105,7 +105,6 @@ KAYNAK = {
  'robertson': 'Robertson, G. L. (2013). *Food packaging: Principles and practice* (3rd ed.). Boca Raton: CRC Press. ISBN 978-1-4398-6241-4.',
  'ohama': 'Ohama, Y. (1998). Polymer-based admixtures. *Cement and Concrete Composites, 20*(2–3), 189–212.',
  'mollah': 'Mollah, M. Y. A., Yu, W., Schennach, R., & Cocke, D. L. (2000). A Fourier transform infrared spectroscopic investigation of the early hydration of Portland cement and the influence of sodium lignosulfonate. *Cement and Concrete Research, 30*(2), 267–273.',
- 'jenkins': 'Jenkins, R., & Snyder, R. L. (1996). *Introduction to X-ray powder diffractometry* (Chemical Analysis, Vol. 138). New York: Wiley. ISBN 978-0-471-51339-1.',
  'zhang': 'Zhang, J., & Scherer, G. W. (2011). Comparison of methods for arresting hydration of cement. *Cement and Concrete Research, 41*(10), 1024–1036. https://doi.org/10.1016/j.cemconres.2011.06.003',
  'snellings': 'Snellings, R., Chwast, J., Cizer, Ö., De Belie, N., Dhandapani, Y., Durdzinski, P., Elsen, J., … Lothenbach, B. (2018). RILEM TC-238 SCM recommendation on hydration stoppage by solvent exchange for the study of hydrate assemblages. *Materials and Structures, 51*(6), 172. https://doi.org/10.1617/s11527-018-1298-5',
  'ylmen': 'Ylmén, R., Jäglid, U., Steenari, B.-M., & Panas, I. (2009). Early hydration and setting of Portland cement monitored by IR, SEM and Vicat techniques. *Cement and Concrete Research, 39*(5), 433–439. https://doi.org/10.1016/j.cemconres.2009.01.017',
@@ -253,8 +252,6 @@ FTIR spektrumları 4000–650 cm⁻¹ aralığında 1 cm⁻¹ aralıkla %T olara
 
 Ham XRD (.rd) ve FTIR (.csv) dosyaları yeniden işlenmiş ve tüm grafikler aynı ölçek ve renklerle çizilmiştir (Referans siyah, 12 µm mavi, 20 µm turuncu, 30 µm yeşil).
 
-Numune yüksekliği kayması, toz XRD'de pik konumlarını etkileyen başlıca hatalardan biridir {c:jenkins}. İzolatex Plus hidrate numunelerinde pikler 0,1–0,7° 2θ kadar yüksek açıya kaymıştır; diğer ürünlerde kayma 0,08°'in altındadır. Kayma, kuvars (26,64°) ya da dolomit (30,94°) piki iç standart alınarak Δ2θ = k·cos θ bağıntısıyla düzeltilmiştir.
-
 Her numunede etrenjit (8,7–9,5°), portlandit (17,7–18,4°), alit (51,45–52,0°) ve kalsit (29,15–29,7°) pencerelerinde doğrusal taban çizgisi üzerindeki net pik alanı hesaplanmıştır. Bu değerler yarı nicel olup yalnızca aynı ürünün numuneleri arasında karşılaştırma için kullanılmıştır. Rietveld analizi yapılmamıştır.
 
 FTIR tekrarlarının ortalaması alınarak absorbansa (A = −log T) çevrilmiştir. 3640 cm⁻¹ portlandit bandının yüksekliği, 3750–2700 cm⁻¹ O–H bandının alanı ve 900–1060 cm⁻¹ aralığındaki Si–O bandının konumu gösterge olarak kullanılmıştır.
@@ -338,11 +335,11 @@ A('''
 
 İzolatex Plus iki bileşenli bir ürün olup ambalaj değişikliği toz bileşeni kapsamaktadır. Kuru harçta kuvars (26,6° ve 20,9°) ile kalsit (29,4°) baskındır; alit ve belit de bulunmaktadır.
 
-Hidrate numunelerin FTIR spektrumlarındaki 2950, 1730, 1160 ve 700 cm⁻¹ bantları sıvı bileşendeki stiren-akrilik polimer dispersiyonuna aittir. Bu bantlar 900–1200 cm⁻¹ Si–O bölgesiyle örtüştüğünden İzolatex Plus'ta C-S-H FTIR ile değerlendirilememiştir. Hidrate numunelerdeki 0,1–0,7°'lik kayma düzeltilmiştir (Bölüm 3.5); ancak esnek membran numuneleri düz bir yüzey oluşturmadığı için pik şiddetleri de etkilenmektedir. Göstergeler Tablo 8 ve 9'da verilmiştir.
+Hidrate numunelerin FTIR spektrumlarındaki 2950, 1730, 1160 ve 700 cm⁻¹ bantları sıvı bileşendeki stiren-akrilik polimer dispersiyonuna aittir. Bu bantlar 900–1200 cm⁻¹ Si–O bölgesiyle örtüştüğünden İzolatex Plus'ta C-S-H FTIR ile değerlendirilememiştir. Göstergeler Tablo 8 ve 9'da verilmiştir.
 
 "İzolatex 05.05.2026" adlı numuneler Referanstır. 9725 numarası hem Referans hem 12 µm 1 günlük ölçümünde kullanılmıştır. 7 günlük 9807 FTIR numunesi 12 µm'dir (tabloda 12 µm*).
 
-Dosya adında "30 µm 7. gün" yazan 9844 (XRD) ve 9880 (FTIR) ölçümleri 28 günlük 30 µm numunesi olarak değerlendirilmiştir. 9844, 28 günlük 9822 ve 9845 ölçümleri arasında, 9880 ise 28 günlük FTIR ölçümleriyle aynı hafta (05.06.2026) alınmıştır. Değerleri de 28. günle uyumludur: etrenjit 102 (7. günde 9–24, 28. günde 81–116), numune yüksekliği kayması 0,20° (7. günde 0,31–0,68°, 28. günde 0,14–0,19°), Si–O bandı 961 cm⁻¹ (28. günde 962–963 cm⁻¹).
+Dosya adında "30 µm 7. gün" yazan 9844 (XRD) ve 9880 (FTIR) ölçümleri 28 günlük 30 µm numunesi olarak değerlendirilmiştir. 9844, 28 günlük 9822 ve 9845 ölçümleri arasında, 9880 ise 28 günlük FTIR ölçümleriyle aynı hafta (05.06.2026) alınmıştır. Değerleri de 28. günle uyumludur: etrenjit 102 (7. günde 9–24, 28. günde 81–116), Si–O bandı 961 cm⁻¹ (28. günde 962–963 cm⁻¹).
 
 #### Kuru harç
 
@@ -465,7 +462,7 @@ Sonuçlar henüz iklim profiline göre ayrıştırılamamaktadır. Numunelerin h
 - Ambalaj bariyer revizyonuna temel oluşturmak için Referans ambalajın yapısı belirlenmeli ve tüm torbaların WVTR değerleri ölçülmelidir {c:astmf1249}.
 - Kuru harçlarda 40–200 °C (bağlı su) ve 400–500 °C (portlandit) kütle kayıpları TGA ile Referansla karşılaştırmalı ölçülmelidir. TGA, XRD'de görünmeyen amorf ön hidratasyonu da yansıtır {c:scrivener2016}.
 - Neme en duyarlı fazlar olan C₃A (kübik ve ortorombik), alçı taşı, basanit ve anhidrit kuru harçlarda Rietveld analiziyle belirlenmelidir {c:dubina,scrivener2004}.
-- XRD en az iki bağımsız numuneyle tekrarlanmalı, agregalı ürünlerde numune 63 µm altına öğütülmeli ya da elenmeli, İzolatex Plus gibi esnek numunelerde yüzey tutucu seviyesine getirilmelidir.
+- XRD en az iki bağımsız numuneyle tekrarlanmalı, agregalı ürünlerde numune 63 µm altına öğütülmeli ya da elenmelidir.
 - Tüm yaşlarda aynı durdurma talimatı (AG_YK_TL_0397) uygulanmalıdır. Literatürde öne çıkan izopropanol ile solvent değişimi {c:zhang,snellings} talimatla karşılaştırmalı olarak denenebilir.
 - Numune ve dosya adlandırması ölçüm sırasında kontrol edilmelidir; bu çalışmada iki ölçümün yaşı dosya adından farklı çıkmıştır (İzolatex Plus 9844 ve 9880).
 - Macunart Referans 7 günlük XRD ölçümü tekrarlanmalıdır.

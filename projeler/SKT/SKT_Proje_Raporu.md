@@ -136,8 +136,6 @@ FTIR spektrumları 4000–650 cm⁻¹ aralığında 1 cm⁻¹ aralıkla %T olara
 
 Ham XRD (.rd) ve FTIR (.csv) dosyaları yeniden işlenmiş ve tüm grafikler aynı ölçek ve renklerle çizilmiştir (Referans siyah, 12 µm mavi, 20 µm turuncu, 30 µm yeşil).
 
-Numune yüksekliği kayması, toz XRD'de pik konumlarını etkileyen başlıca hatalardan biridir [20]. İzolatex Plus hidrate numunelerinde pikler 0,1–0,7° 2θ kadar yüksek açıya kaymıştır; diğer ürünlerde kayma 0,08°'in altındadır. Kayma, kuvars (26,64°) ya da dolomit (30,94°) piki iç standart alınarak Δ2θ = k·cos θ bağıntısıyla düzeltilmiştir.
-
 Her numunede etrenjit (8,7–9,5°), portlandit (17,7–18,4°), alit (51,45–52,0°) ve kalsit (29,15–29,7°) pencerelerinde doğrusal taban çizgisi üzerindeki net pik alanı hesaplanmıştır. Bu değerler yarı nicel olup yalnızca aynı ürünün numuneleri arasında karşılaştırma için kullanılmıştır. Rietveld analizi yapılmamıştır.
 
 FTIR tekrarlarının ortalaması alınarak absorbansa (A = −log T) çevrilmiştir. 3640 cm⁻¹ portlandit bandının yüksekliği, 3750–2700 cm⁻¹ O–H bandının alanı ve 900–1060 cm⁻¹ aralığındaki Si–O bandının konumu gösterge olarak kullanılmıştır.
@@ -477,7 +475,7 @@ Macunart kuru harcında ön hidratasyon izine rastlanmamıştır. 20 ve 30 µm'd
 | 28 gün | 30 µm | 9858 | 98 | 435 | 4 | 1452 |
 | Kuru harç (9811, değerlendirme dışı) | Referans | 9811 | 121 | 718 | 13 | 1604 |
 
-: Tablo 6. Macunart XRD net pik alanları (k.b.; doğrusal taban çizgisi üzerindeki alan, numune yüksekliği kayması düzeltilmiş)
+: Tablo 6. Macunart XRD net pik alanları (k.b.; doğrusal taban çizgisi üzerindeki alan)
 
 | Yaş | Ambalaj | Ölçüm no | n | Ca(OH)₂ 3640 cm⁻¹ (mAbs) | O–H bandı alanı (k.b.) | Si–O bandı minimumu (cm⁻¹) |
 |---|---|---|--:|--:|--:|--:|
@@ -502,11 +500,11 @@ Macunart kuru harcında ön hidratasyon izine rastlanmamıştır. 20 ve 30 µm'd
 
 İzolatex Plus iki bileşenli bir ürün olup ambalaj değişikliği toz bileşeni kapsamaktadır. Kuru harçta kuvars (26,6° ve 20,9°) ile kalsit (29,4°) baskındır; alit ve belit de bulunmaktadır.
 
-Hidrate numunelerin FTIR spektrumlarındaki 2950, 1730, 1160 ve 700 cm⁻¹ bantları sıvı bileşendeki stiren-akrilik polimer dispersiyonuna aittir. Bu bantlar 900–1200 cm⁻¹ Si–O bölgesiyle örtüştüğünden İzolatex Plus'ta C-S-H FTIR ile değerlendirilememiştir. Hidrate numunelerdeki 0,1–0,7°'lik kayma düzeltilmiştir (Bölüm 3.5); ancak esnek membran numuneleri düz bir yüzey oluşturmadığı için pik şiddetleri de etkilenmektedir. Göstergeler Tablo 8 ve 9'da verilmiştir.
+Hidrate numunelerin FTIR spektrumlarındaki 2950, 1730, 1160 ve 700 cm⁻¹ bantları sıvı bileşendeki stiren-akrilik polimer dispersiyonuna aittir. Bu bantlar 900–1200 cm⁻¹ Si–O bölgesiyle örtüştüğünden İzolatex Plus'ta C-S-H FTIR ile değerlendirilememiştir. Göstergeler Tablo 8 ve 9'da verilmiştir.
 
 "İzolatex 05.05.2026" adlı numuneler Referanstır. 9725 numarası hem Referans hem 12 µm 1 günlük ölçümünde kullanılmıştır. 7 günlük 9807 FTIR numunesi 12 µm'dir (tabloda 12 µm*).
 
-Dosya adında "30 µm 7. gün" yazan 9844 (XRD) ve 9880 (FTIR) ölçümleri 28 günlük 30 µm numunesi olarak değerlendirilmiştir. 9844, 28 günlük 9822 ve 9845 ölçümleri arasında, 9880 ise 28 günlük FTIR ölçümleriyle aynı hafta (05.06.2026) alınmıştır. Değerleri de 28. günle uyumludur: etrenjit 102 (7. günde 9–24, 28. günde 81–116), numune yüksekliği kayması 0,20° (7. günde 0,31–0,68°, 28. günde 0,14–0,19°), Si–O bandı 961 cm⁻¹ (28. günde 962–963 cm⁻¹).
+Dosya adında "30 µm 7. gün" yazan 9844 (XRD) ve 9880 (FTIR) ölçümleri 28 günlük 30 µm numunesi olarak değerlendirilmiştir. 9844, 28 günlük 9822 ve 9845 ölçümleri arasında, 9880 ise 28 günlük FTIR ölçümleriyle aynı hafta (05.06.2026) alınmıştır. Değerleri de 28. günle uyumludur: etrenjit 102 (7. günde 9–24, 28. günde 81–116), Si–O bandı 961 cm⁻¹ (28. günde 962–963 cm⁻¹).
 
 #### Kuru harç
 
@@ -573,7 +571,7 @@ Etrenjit (15–58) ve portlandit (10–45) tüm ambalajlarda gürültü düzeyin
 | 28 gün | 20 µm | 9845 | 116 | 428 | 30 | 1814 |
 | 28 gün | 30 µm | 9844 | 102 | 509 | 36 | 1644 |
 
-: Tablo 8. İzolatex Plus XRD net pik alanları (k.b.; doğrusal taban çizgisi üzerindeki alan, numune yüksekliği kayması düzeltilmiş)
+: Tablo 8. İzolatex Plus XRD net pik alanları (k.b.; doğrusal taban çizgisi üzerindeki alan)
 
 | Yaş | Ambalaj | Ölçüm no | n | Ca(OH)₂ 3640 cm⁻¹ (mAbs) | O–H bandı alanı (k.b.) | Si–O bandı minimumu (cm⁻¹) |
 |---|---|---|--:|--:|--:|--:|
@@ -657,7 +655,7 @@ Technopool kuru harcında ön hidratasyon izi görülmemesine karşın Referans 
 | 28 gün | 20 µm | 9820 | 181 | 516 | 3 | 147 |
 | 7 gün (durdurulmamış) | 20 µm | 9741 | 301 | 994 | 34 | 333 |
 
-: Tablo 10. Technopool XRD net pik alanları (k.b.; doğrusal taban çizgisi üzerindeki alan, numune yüksekliği kayması düzeltilmiş)
+: Tablo 10. Technopool XRD net pik alanları (k.b.; doğrusal taban çizgisi üzerindeki alan)
 
 | Yaş | Ambalaj | Ölçüm no | n | Ca(OH)₂ 3640 cm⁻¹ (mAbs) | O–H bandı alanı (k.b.) | Si–O bandı minimumu (cm⁻¹) |
 |---|---|---|--:|--:|--:|--:|
@@ -707,7 +705,7 @@ Sonuçlar henüz iklim profiline göre ayrıştırılamamaktadır. Numunelerin h
 - Ambalaj bariyer revizyonuna temel oluşturmak için Referans ambalajın yapısı belirlenmeli ve tüm torbaların WVTR değerleri ölçülmelidir [9].
 - Kuru harçlarda 40–200 °C (bağlı su) ve 400–500 °C (portlandit) kütle kayıpları TGA ile Referansla karşılaştırmalı ölçülmelidir. TGA, XRD'de görünmeyen amorf ön hidratasyonu da yansıtır [12].
 - Neme en duyarlı fazlar olan C₃A (kübik ve ortorombik), alçı taşı, basanit ve anhidrit kuru harçlarda Rietveld analiziyle belirlenmelidir [7, 13].
-- XRD en az iki bağımsız numuneyle tekrarlanmalı, agregalı ürünlerde numune 63 µm altına öğütülmeli ya da elenmeli, İzolatex Plus gibi esnek numunelerde yüzey tutucu seviyesine getirilmelidir.
+- XRD en az iki bağımsız numuneyle tekrarlanmalı, agregalı ürünlerde numune 63 µm altına öğütülmeli ya da elenmelidir.
 - Tüm yaşlarda aynı durdurma talimatı (AG_YK_TL_0397) uygulanmalıdır. Literatürde öne çıkan izopropanol ile solvent değişimi [14, 15] talimatla karşılaştırmalı olarak denenebilir.
 - Numune ve dosya adlandırması ölçüm sırasında kontrol edilmelidir; bu çalışmada iki ölçümün yaşı dosya adından farklı çıkmıştır (İzolatex Plus 9844 ve 9880).
 - Macunart Referans 7 günlük XRD ölçümü tekrarlanmalıdır.
@@ -751,8 +749,6 @@ Sonuçlar henüz iklim profiline göre ayrıştırılamamaktadır. Numunelerin h
 [18] Yu, P., Kirkpatrick, R. J., Poe, B., McMillan, P. F., & Cong, X. (1999). Structure of calcium silicate hydrate (C-S-H): Near-, mid-, and far-infrared spectroscopy. *Journal of the American Ceramic Society, 82*(3), 742–748. https://doi.org/10.1111/j.1151-2916.1999.tb01826.x
 
 [19] Trezza, M. A., & Lavat, A. E. (2001). Analysis of the system 3CaO·Al₂O₃–CaSO₄·2H₂O–CaCO₃–H₂O by FT-IR spectroscopy. *Cement and Concrete Research, 31*(6), 869–872. https://doi.org/10.1016/S0008-8846(01)00502-6
-
-[20] Jenkins, R., & Snyder, R. L. (1996). *Introduction to X-ray powder diffractometry* (Chemical Analysis, Vol. 138). New York: Wiley. ISBN 978-0-471-51339-1.
 
 # Ek A. Veri Dosyaları
 
