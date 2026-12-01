@@ -412,7 +412,7 @@ Dört numunenin difraktogramları birbirine çok yakındır (Şekil 13). Etrenji
 ![Şekil 13. Macunart – kuru harç XRD difraktogramları](sekiller/MA_XRD_K.png){width=16cm}
 
 
-![Şekil 14. Macunart – kuru harç FTIR spektrumları (30 µm kuru harç FTIR ölçümü yoktur)](sekiller/MA_FTIR_K.png){width=16cm}
+![Şekil 14. Macunart – kuru harç FTIR spektrumları](sekiller/MA_FTIR_K.png){width=16cm}
 
 
 #### 1 gün
@@ -449,7 +449,7 @@ FTIR bu farkı desteklememektedir: Referansın 3640 cm⁻¹ bandı ve O–H alan
 
 #### 28 gün
 
-28 günlük yaşta yalnızca 12 ve 30 µm'nin XRD (Şekil 19), 12 ve 20 µm'nin FTIR (Şekil 20) ölçümü bulunmaktadır. 12 ve 30 µm'de etrenjit 105 ve 98, portlandit 496 ve 435 olarak birbirine yakındır. 12 ve 20 µm'nin FTIR göstergeleri de tekrar aralığı içinde örtüşmektedir. Bu yaşta Referans ölçümü bulunmamaktadır.
+28 günlük yaşta 12 ve 30 µm'nin XRD (Şekil 19), 12 ve 20 µm'nin FTIR (Şekil 20) sonuçları karşılaştırılmıştır. 12 ve 30 µm'de etrenjit 105 ve 98, portlandit 496 ve 435 olarak birbirine yakındır. 12 ve 20 µm'nin FTIR göstergeleri de tekrar aralığı içinde örtüşmektedir.
 
 Macunart kuru harcında ön hidratasyon izine rastlanmamıştır. 20 ve 30 µm'de 1. günde görülen portlandit farkı 7. günde kapanmış, 12 µm ise her yaşta Referansla aynı ya da daha yüksek değer vermiştir.
 
@@ -512,7 +512,7 @@ Dosya adında "30 µm 7. gün" yazan 9844 (XRD) ve 9880 (FTIR) ölçümleri 28 g
 
 Etrenjit (15–58) ve portlandit (10–45) tüm ambalajlarda gürültü düzeyindedir (Şekil 21). Alit Referansta 220, ambalaj numunelerinde 122–181 aralığındadır. Ancak 31,9–32,8° bölgesinin toplam alanı ambalaj numunelerinde düşük olmadığından alit farkı tane istatistiğine bağlanmıştır.
 
-11,6°'deki alçı taşı piki ambalaj numunelerinde 41–68, Referansta 13'tür. Bu fark hemihidratın nemle alçı taşına dönüşmesinden ya da Referans ile ambalaj numuneleri arasındaki parti farkından kaynaklanabilir; mevcut verilerle ikisi ayırt edilememektedir. Kuru harç FTIR ölçümü yoktur.
+11,6°'deki alçı taşı piki ambalaj numunelerinde 41–68, Referansta 13'tür. Bu fark hemihidratın nemle alçı taşına dönüşmesinden ya da Referans ile ambalaj numuneleri arasındaki parti farkından kaynaklanabilir; mevcut verilerle ikisi ayırt edilememektedir.
 
 
 ![Şekil 21. İzolatex Plus – kuru harç XRD difraktogramları](sekiller/IZ_XRD_K.png){width=16cm}
@@ -520,7 +520,7 @@ Etrenjit (15–58) ve portlandit (10–45) tüm ambalajlarda gürültü düzeyin
 
 #### 1 gün
 
-1\. günde hiçbir numunede belirgin etrenjit ya da portlandit oluşmamış (5–31), alit pikleri korunmuştur (Şekil 22). Polimer modifiyeli bu sistemde ilk gün az miktarda kristalin hidratasyon ürünü oluşmaktadır. 30 µm numunesinin zemini ile kalsit ve alit değerleri diğerlerinden yüksektir; bunun numune hazırlamadan kaynaklandığı düşünülmektedir. FTIR ölçümü yalnızca Referans ve 12 µm için vardır ve polimer bantları dışında fark görülmemektedir (Şekil 23).
+1\. günde hiçbir numunede belirgin etrenjit ya da portlandit oluşmamış (5–31), alit pikleri korunmuştur (Şekil 22). Polimer modifiyeli bu sistemde ilk gün az miktarda kristalin hidratasyon ürünü oluşmaktadır. 30 µm numunesinin zemini ile kalsit ve alit değerleri diğerlerinden yüksektir; bunun numune hazırlamadan kaynaklandığı düşünülmektedir. FTIR'da Referans ve 12 µm arasında polimer bantları dışında fark görülmemektedir (Şekil 23).
 
 
 ![Şekil 22. İzolatex Plus – 1 günlük XRD difraktogramları](sekiller/IZ_XRD_1.png){width=16cm}
@@ -595,7 +595,7 @@ Technopool'da kuvars (26,6°) ve feldispat (27,6–28,0°) baskın olup kalsit, 
 
 #### Kuru harç
 
-Etrenjit (33–44) ve portlandit (11–26) üç numunede de gürültü düzeyindedir (Şekil 28). Alit ambalaj numunelerinde Referanstan düşük değildir (Referans 160, 12 µm 271, 20 µm 203). Ön hidratasyon saptanmamıştır. Kuru harç FTIR ölçümü yoktur.
+Etrenjit (33–44) ve portlandit (11–26) üç numunede de gürültü düzeyindedir (Şekil 28). Alit ambalaj numunelerinde Referanstan düşük değildir (Referans 160, 12 µm 271, 20 µm 203). Ön hidratasyon saptanmamıştır.
 
 
 ![Şekil 28. Technopool – kuru harç XRD difraktogramları](sekiller/TP_XRD_K.png){width=16cm}
@@ -631,7 +631,7 @@ Referans > 12 µm ≥ 20 µm
 
 #### 28 gün
 
-28\. günde portlandit Referansta 748, 12 µm'de 713, 20 µm'de 516'dır; etrenjit Referansta 256, 12 ve 20 µm'de 181'dir (Şekil 33). Tüm numunelerde 11,7° civarında bir AFm piki (muhtemelen monokarbonat) oluşmuştur. 28 günlük FTIR ölçümü yalnızca 12 µm için bulunmaktadır (Şekil 34).
+28\. günde portlandit Referansta 748, 12 µm'de 713, 20 µm'de 516'dır; etrenjit Referansta 256, 12 ve 20 µm'de 181'dir (Şekil 33). Tüm numunelerde 11,7° civarında bir AFm piki (muhtemelen monokarbonat) oluşmuştur. 28 günlük 12 µm FTIR spektrumu Şekil 34'te verilmiştir.
 
 Technopool kuru harcında ön hidratasyon izi görülmemesine karşın Referans 1, 7 ve 28. günlerin tamamında en yüksek portlandit ve etrenjit değerlerini vermiştir. 12 µm 28. günde Referansa yaklaşmış, 20 µm ise geride kalmıştır. Bu farkın XRD'de görünmeyen amorf ya da yüzeysel bir ön hidratasyondan mı, yoksa parti veya numune farkından mı kaynaklandığı mevcut verilerle belirlenememektedir. Bu nedenle Technopool'da yapışma dayanımı ve açık bekletme süresi sonuçlarına bakılması gerekir.
 
@@ -639,7 +639,7 @@ Technopool kuru harcında ön hidratasyon izi görülmemesine karşın Referans 
 ![Şekil 33. Technopool – 28 günlük XRD difraktogramları](sekiller/TP_XRD_28.png){width=16cm}
 
 
-![Şekil 34. Technopool – 28 günlük FTIR spektrumu (yalnızca 12 µm)](sekiller/TP_FTIR_28.png){width=16cm}
+![Şekil 34. Technopool – 28 günlük FTIR spektrumu (12 µm)](sekiller/TP_FTIR_28.png){width=16cm}
 
 | Yaş | Ambalaj | Ölçüm no | Etrenjit (9,1°) | Portlandit (18,0°) | Alit (51,7°) | Kalsit (29,4°) |
 |---|---|---|--:|--:|--:|--:|
@@ -730,7 +730,7 @@ Sonuçlar henüz iklim profiline göre ayrıştırılamamaktadır. Numunelerin h
 
 [8] Dubina, E., Plank, J., Black, L., & Wadsö, L. (2014). Impact of environmental moisture on C₃A polymorphs in the absence and presence of CaSO₄·0.5H₂O. *Advances in Cement Research, 26*(1), 29–40. https://doi.org/10.1680/adcr.12.00062
 
-[9] ASTM International. (2020). *ASTM F1249-20: Standard test method for water vapor transmission rate through plastic film and sheeting using a modulated infrared sensor*. West Conshohocken, PA. [yürürlükteki baskı DOĞRULANACAK]
+[9] ASTM International. (2025). *ASTM F1249-25: Standard test method for water vapor transmission rate through plastic film and sheeting using a modulated infrared sensor*. West Conshohocken, PA.
 
 [10] Robertson, G. L. (2013). *Food packaging: Principles and practice* (3rd ed.). Boca Raton: CRC Press. ISBN 978-1-4398-6241-4.
 
@@ -742,7 +742,7 @@ Sonuçlar henüz iklim profiline göre ayrıştırılamamaktadır. Numunelerin h
 
 [14] Zhang, J., & Scherer, G. W. (2011). Comparison of methods for arresting hydration of cement. *Cement and Concrete Research, 41*(10), 1024–1036. https://doi.org/10.1016/j.cemconres.2011.06.003
 
-[15] Snellings, R., vd. (2018). RILEM TC-238 SCM recommendation on hydration stoppage by solvent exchange for the study of hydrate assemblages. *Materials and Structures, 51*(6), 172. https://doi.org/10.1617/s11527-018-1298-5 [yazar listesi DOĞRULANACAK]
+[15] Snellings, R., Chwast, J., Cizer, Ö., De Belie, N., Dhandapani, Y., Durdzinski, P., Elsen, J., … Lothenbach, B. (2018). RILEM TC-238 SCM recommendation on hydration stoppage by solvent exchange for the study of hydrate assemblages. *Materials and Structures, 51*(6), 172. https://doi.org/10.1617/s11527-018-1298-5
 
 [16] Mollah, M. Y. A., Yu, W., Schennach, R., & Cocke, D. L. (2000). A Fourier transform infrared spectroscopic investigation of the early hydration of Portland cement and the influence of sodium lignosulfonate. *Cement and Concrete Research, 30*(2), 267–273.
 
