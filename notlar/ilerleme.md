@@ -4,7 +4,7 @@ Her oturum sonunda güncellenir. En yeni kayıt en üstte.
 
 ## Açık işler
 
-- [ ] ASES Bergama özeti (son gün 3 Aralık 2026): Müge Hoca ve Nevin Hoca e-postaları, Nevin Hoca ünvanı (sarı); sunum türü (sözlü/poster) ve sunan yazar; ön sonuç eklenip eklenmeyeceği
+- [ ] ASES Bergama özeti (son gün 3 Aralık 2026): Nevin Hoca'nın ünvanı ve kurumu (sarı); XRD/FTIR ön bulguları öğrenciden gelirse özete eklenecek
 
 - [ ] Konferans özeti: verileri `veriler/` klasörüne, konferans şablonunu `konferans/` klasörüne yükle
 
@@ -25,6 +25,7 @@ Her oturum sonunda güncellenir. En yeni kayıt en üstte.
 
 ### 2026-12-02
 - ASES Uluslararası Bergama Bilimsel Araştırmalar Kongresi için Türkçe + İngilizce özet kongre şablonuna göre hazırlandı: `konferans/ases-bergama-2026/` (TR 280, EN 331 kelime). Kongre kuralları README'de.
+- Poster sunumu seçildi (dosya `-ps1`); e-postalar eklendi. Öğrenci XRD/FTIR yapıldığını söyledi ama veri vermedi: özete yalnızca "analizler yapıldı, değerlendirme sürüyor" yazıldı, bulgu uydurulmadı.
 - Uygulama numuneleri her yerde "harç" olarak yazıldı (öğrenci teyidi).
 
 ### 2026-11-10

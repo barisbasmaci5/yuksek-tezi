@@ -20,4 +20,4 @@
 ## Dosyalar
 
 - `ornek-sablon.docx` — kongrenin özet şablonu
-- `barisbasmaci-ecology2026-ss1.docx` — hazırlanan özet (TR + EN)
+- `barisbasmaci-ecology2026-ps1.docx` — hazırlanan özet (TR + EN), poster sunumu
