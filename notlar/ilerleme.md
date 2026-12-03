@@ -23,6 +23,9 @@ Her oturum sonunda güncellenir. En yeni kayıt en üstte.
 
 ## Oturum kayıtları
 
+### 2026-12-03
+- ASES özeti için yerel benzerlik kontrolü (6 kelimelik dizi): öğrencinin kendi Drive taslaklarıyla TR %27, EN %25 örtüşme; BAP ile %2; web'de birebir eşleşme bulunmadı. Turnitin ve yapay zekâ tespiti yapılamadı (erişim yok). Eski taslak başka kongrede yayımlandıysa kendinden intihal riski — öğrenciye soruldu.
+
 ### 2026-12-02
 - ASES Uluslararası Bergama Bilimsel Araştırmalar Kongresi için Türkçe + İngilizce özet kongre şablonuna göre hazırlandı: `konferans/ases-bergama-2026/` (TR 280, EN 331 kelime). Kongre kuralları README'de.
 - Poster sunumu seçildi (dosya `-ps1`); e-postalar eklendi. Öğrenci XRD/FTIR yapıldığını söyledi ama veri vermedi: özete yalnızca "analizler yapıldı, değerlendirme sürüyor" yazıldı, bulgu uydurulmadı.
