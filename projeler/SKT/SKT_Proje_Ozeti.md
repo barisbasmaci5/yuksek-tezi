@@ -18,7 +18,7 @@ Proje, farklı iklim koşullarında ürün stabilitesini artırmak ve raf ömrü
 | Yaşlandırma | Soğuk ve sıcak iklim profilleri (sıcaklık, nem, yağış; 24 saatlik döngü). 45 günlük uygulama 2 yıllık depolamaya eşdeğer kabul edilmiştir. Soğuk profil: 06.03–21.04.2026 |
 | Mikroyapı | Kuru harç ile 1, 7 ve 28 günlük hidrate numunelerde XRD (44 ölçüm) ve FTIR (59 ölçüm). Hidrate numuneler teknik föylerdeki karışım oranlarıyla hazırlandı; hidratasyon AG_YK_TL_0397 talimatıyla durduruldu |
 | Değerlendirme | Etrenjit, portlandit ve alit için net XRD pik alanları; FTIR'da portlandit bandı, O–H bandı ve Si–O bandı konumu |
-| Performans | Ürün bazında tanımlandı (yapışma, basınç/eğilme dayanımı, priz, kap ömrü vb.); sonuçlar henüz yok |
+| Performans | Technopool ve Groutart Rapid tamamlandı (her ambalaj için üç test yapan); diğer ürünler sonraki raporda |
 
 Groutart Rapid ve Mastar 10 bulguları ekibin önceki değerlendirmesinden alınmıştır. Macunart, İzolatex Plus ve Technopool ham verileri bu çalışma için yeniden işlenmiştir.
 
@@ -28,11 +28,11 @@ Kuru harçta ön hidratasyon görülmemiştir: Macunart, İzolatex Plus ve Techn
 
 | Ürün | Bulgu | Ara sonuç |
 |--------|------------------------------|----------|
-| Groutart Rapid | 20 µm en dengeli hidratasyonu göstermiştir. | Olumsuz etki yok |
+| Groutart Rapid | Mikroyapıda 20 µm en dengeli. Performansta 24 saatlik ve 7 günlük basınç dayanımı Referansla aynı ya da %3–6 yüksek, kılcal su emme yaklaşık %20 düşük. Betona yapışma zayıf: 7. günde Referansın %11–28 altında, 28. günde ambalaj numunelerinin hepsinde karotlar alınırken koptu (Referans 0,43 N/mm²). | Yapışma testi tekrarlanmalı; ambalaj kararı bekletilmeli |
 | Mastar 10 | 30 µm üç yaşta da üst sıralardadır. | Olumsuz etki yok |
 | Macunart | 1. günde 20 ve 30 µm'de portlandit yaklaşık yarı düzeydedir (504 ve 436; Ref 959). Fark 7. günde kapanmıştır. 12 µm her yaşta Referansa eşit ya da üstündür. Referansın 7 günlük XRD değeri beklenenden düşüktür; ölçüm tekrarlanmalıdır. | Olumsuz etki yok |
 | İzolatex Plus | 7. günde 12 µm > Ref > 20 > 30 µm (XRD ve FTIR uyumlu). 28. günde 30 ≈ 20 > 12 µm ≈ Ref; 30 µm erken yaşta geride kalsa da 28. günde en yüksek portlandit değerini vermiştir. | Olumsuz etki yok; alçı taşı farkı izlenmeli |
-| Technopool | Referans her yaşta öndedir: 1. günde portlandit yaklaşık 2 kat, 7. günde yaklaşık %26 yüksektir. 28. günde 12 µm Referansa yaklaşmış (713 ve 748), 20 µm geride kalmıştır (516). | Bariyer yeniden değerlendirilmeli |
+| Technopool | Mikroyapıda Referans her yaşta öndedir (1. günde portlandit yaklaşık 2 kat). Bu fark performansa yansımamıştır: 28 günlük kuru çekme 1,88 / 1,96 / 1,77 N/mm² (Ref / 12 / 20 µm), ıslak çekme, açık zaman ve esneklik Referansla aynı düzeyde. | Olumsuz etki yok |
 
 Film kalınlığı tek başına belirleyici değildir. Kalınlık arttıkça sonuçların iyileştiği bir eğilim görülmemiştir. Torbalar ölçülmüş su buharı geçirgenliği (WVTR) değerleriyle karşılaştırılmalıdır.
 
@@ -40,17 +40,17 @@ Yöntemle ilgili iki tespit yapılmıştır. Hidratasyonu durdurulmayan numunede
 
 # Projeye Etkisi
 
-Mikroyapı verilerine göre Macunart ve İzolatex Plus'ta 12 ve 20 µm ambalajlar için bariyer revizyonu gerekmemektedir. Technopool, ambalaj bariyerinin yeniden değerlendirilmesi gerekebilecek tek üründür. 2025 çalışmasında neme en duyarlı ürünler CAC içerenler olmuştu; bu çalışmada ise CAC içeren Groutart Rapid ve Mastar 10'da olumsuz etki görülmemiş, geride kalan ürün tekli bağlayıcılı Technopool olmuştur. Bu nedenle bariyer değerlendirmesi ürün bazında yapılmalıdır. Sonuçlar henüz iklim profiline göre ayrıştırılamadığından pazara özel SKT önerisi verilememektedir. SKT kararı performans testleriyle birlikte verilecektir.
+Macunart ve İzolatex Plus'ta mikroyapı verileri, Technopool'da ise mikroyapı ve performans verileri birlikte 12 ve 20 µm ambalajlar için bariyer revizyonu gerektirmemektedir. Performans açısından tek olumsuz bulgu CAC içeren Groutart Rapid'in betona yapışmasındadır. Ekibin 2025 çalışmasında da neme en duyarlı ürünler CAC içerenler olmuştu. Groutart Rapid'de bu bulgunun nedeni netleşmeden ambalaj kararı verilmemelidir. Sonuçlar henüz iklim profiline göre ayrıştırılamadığından pazara özel SKT önerisi verilememektedir.
 
 # Açık Noktalar
 
 - Hangi ürünün hangi iklim profiline girdiği ve sıcak profilin uygulama tarihleri
 - Macunart'ın bağlayıcı sistemi
-- Performans test sonuçları ve uygulanacak standartlar (sonraki raporda eklenecek)
+- Mastar 10, Macunart ve İzolatex Plus'ın performans test sonuçları (sonraki raporda eklenecek)
 
 # Sonraki Adımlar
 
-1. Performans testlerini Referansla karşılaştırmalı olarak tamamlamak.
+1. Groutart Rapid'in 28 günlük betona yapışma testini tekrarlamak; kopma yerini kaydetmek ve Referansla aynı yayılmada çalışmak. Kalan üç ürünün performans testlerini tamamlamak.
 2. Torbaların WVTR değerlerini ölçmek.
 3. Kuru harçlarda TGA ile bağlı su ve portlandit ölçmek; neme duyarlı fazları (C₃A, alçı taşı, basanit, anhidrit) Rietveld analiziyle belirlemek.
 4. Sıcak ve soğuk profilleri her ürün ve ambalajda ayrı uygulamak, ara yaşlandırma süreleri (6 ve 12 ay eşdeğeri) eklemek.

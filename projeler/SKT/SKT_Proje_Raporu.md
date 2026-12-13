@@ -17,7 +17,7 @@ Bu proje, söz konusu öneriden hareketle, farklı iklim koşullarında ürün s
 
 Projeden beklenen çıktılar, farklı coğrafi pazarlarda ürün dayanıklılığının artırılması, kalite kayıplarının azaltılması ve daha uzun raf ömrüne sahip ürünlerin geliştirilmesidir. Bu çıktıların çevresel ve ekonomik sürdürülebilirlik hedeflerine de katkı sağlaması beklenmektedir. Sonuçların performansa göre ticarileştirilmesi ve akademik yayına dönüştürülmesi planlanmaktadır.
 
-Bu rapor projenin mikroyapı ayağına ait ara rapordur ve Groutart Rapid, Mastar 10, Macunart, İzolatex Plus ve Technopool ürünlerini kapsamaktadır. Raporun sorusu, ambalaj tipinin depolama sırasında ürüne nem girişini değiştirip değiştirmediği ve buna bağlı olarak ön hidratasyon ya da hidratasyonda gecikme oluşup oluşmadığıdır. Performans test sonuçları sonraki raporda verilecektir.
+Bu rapor projenin mikroyapı ayağına ait ara rapordur ve Groutart Rapid, Mastar 10, Macunart, İzolatex Plus ve Technopool ürünlerini kapsamaktadır. Raporun sorusu, ambalaj tipinin depolama sırasında ürüne nem girişini değiştirip değiştirmediği ve buna bağlı olarak ön hidratasyon ya da hidratasyonda gecikme oluşup oluşmadığıdır. Technopool ve Groutart Rapid'in performans test sonuçları Bölüm 4.6'da verilmiştir; diğer ürünlerin sonuçları sonraki raporda verilecektir.
 
 # 2. Literatür Özeti
 
@@ -144,7 +144,7 @@ Aynı numunenin FTIR tekrarları arasında O–H bandı alanı %25–30'a kadar 
 
 ## 3.4. Performans testleri
 
-Ürünlere uygulanacak performans testleri Ürün Listesi dosyasındaki Testler sayfasında tanımlanmıştır (Tablo 5). Testler referans ambalajla karşılaştırmalı yapılacak ve ürünlerin kalite kontrol planlarındaki limit değerlerle değerlendirilecektir. Uygulanacak standartlar ve kalite kontrol planı kodları performans sonuçlarıyla birlikte verilecektir.
+Ürünlere uygulanacak performans testleri Ürün Listesi dosyasındaki Testler sayfasında tanımlanmıştır (Tablo 5). Testler Referans ambalajla karşılaştırmalı yapılmaktadır. Technopool ve Groutart Rapid'in testleri her ambalaj için üç test yapan (İÇ, CE ve AA) tarafından paralel olarak yürütülmüş ve sonuçlar üç test yapanın ortalaması ile aralığı olarak verilmiştir. Technopool'da kayma EN 1308, çekme yapışma dayanımları EN 1348, açık zaman EN 1346, esneklik EN 12002'ye; Groutart Rapid'de kılcal su emme EN 13057'ye göre ölçülmüştür. Diğer ürünlerin standartları sonuçlarıyla birlikte verilecektir.
 
 | Ürün | Testler |
 |---|---|
@@ -670,33 +670,93 @@ Technopool kuru harcında ön hidratasyon izi görülmemesine karşın Referans 
 : Tablo 11. Technopool FTIR göstergeleri (tekrar ölçümlerin ortalaması; parantez içinde en küçük–en büyük değer)
 
 
+### 4.6. Performans Test Sonuçları
+
+Bu bölümde Technopool ve Groutart Rapid'in performans test sonuçları verilmiştir. Değerler üç test yapanın ortalamasıdır; parantez içinde test yapanların ortalamaları arasındaki aralık, köşeli parantez içinde Referansa göre fark verilmiştir. Şekil 35 ve 36'da nokta üç test yapanın ortalamasını, çizgi test yapanlar arasındaki aralığı, gri bant ise Referansın kendi aralığını göstermektedir. Gri bandın içinde kalan farklar ölçüm saçılımından ayırt edilemez.
+
+#### Technopool
+
+Testler 04.05–01.06.2026 tarihleri arasında, %23 su oranıyla yapılmıştır (Tablo 12, Şekil 35).
+
+| Özellik | Birim | Referans | 12 µm | 20 µm |
+|---|---|---|---|---|
+| Kayma (EN 1308) | mm | 0,32 (0,16–0,53) | 0,16 (0,10–0,24) [−%51] | 0,19 (0,17–0,21) [−%41] |
+| 7 günlük kuru çekme (EN 1348) | N/mm² | 1,51 (1,45–1,64) | 1,56 (1,54–1,61) [+%3] | 1,53 (1,50–1,57) [+%1] |
+| 28 günlük kuru çekme (EN 1348) | N/mm² | 1,88 (1,73–2,08) | 1,96 (1,89–2,08) [+%4] | 1,77 (1,51–1,91) [−%6] |
+| Islak çekme (EN 1348) | N/mm² | 0,79 (0,72–0,84) | 0,81 (0,75–0,85) [+%4] | 0,75 (0,68–0,83) [−%5] |
+| Sıcak çekme (EN 1348) | N/mm² | 1,79 (1,45–2,13)* | 1,75 (1,60–1,84) [−%2] | 2,03 (1,78–2,18) [+%14] |
+| 7 günlük açık zaman, 30. dk (EN 1346) | N/mm² | 0,88 (0,72–1,12) | 0,84 (0,69–0,93) [−%4] | 0,94 (0,79–1,17) [+%7] |
+| 28 günlük açık zaman, 30. dk (EN 1346) | N/mm² | 0,90 (0,72–1,19) | 0,95 (0,77–1,04) [+%6] | 0,86 (0,75–0,94) [−%4] |
+| Esneklik, 28 gün (EN 12002) | mm | 3,95 (3,53–4,54) | 3,89 (3,80–3,97) [−%2] | 3,93 (3,51–4,49) [−%1] |
+
+: Tablo 12. Technopool performans test sonuçları (üç test yapanın ortalaması; *iki test yapanın ortalaması)
+
+
+12 ve 20 µm ambalajlardaki ürünün çekme dayanımları Referansla aynı düzeydedir. 28 günlük kuru çekme dayanımı Referansta 1,88, 12 µm'de 1,96, 20 µm'de 1,77 N/mm²; ıslak çekme dayanımı sırasıyla 0,79, 0,81 ve 0,75 N/mm²'dir. 20 µm'de 28 günlük kuru çekme ve ıslak çekmedeki %5–6'lık düşüş, Referansın kendi test yapanlar arası aralığının (28 günlük kuru çekmede 1,73–2,08 N/mm²) içindedir. Açık zaman (30. dk) ve esneklik değerleri de Referansla örtüşmektedir. Kayma 12 ve 20 µm'de Referanstan düşük ölçülmüştür, ancak Referansın kendi değerleri 0,16–0,53 mm arasında dağılmaktadır. Referansın sıcak çekme ortalaması iki test yapana dayanmaktadır; bir test yapanda numune zamanında etüve konmamış, bazı değerler alt sınır (>) olarak kaydedilmiştir.
+
+XRD'de Referansın 1, 7 ve 28. günlerde daha fazla portlandit ve etrenjit oluşturduğu görülmüştü (Bölüm 4.5). Bu fark performans testlerine yansımamıştır. 20 µm'deki küçük düşüş XRD'deki geride kalmayla aynı yöndedir, ancak ölçüm saçılımından ayırt edilemeyecek büyüklüktedir. Bu sonuçlara göre Technopool'da 12 ve 20 µm ambalajlar performans kaybına yol açmamıştır.
+
+
+![Şekil 35. Technopool – performans sonuçlarının Referansa göre farkı](sekiller/TP_PERF.png){width=16cm}
+
+
+#### Groutart Rapid
+
+Groutart Rapid numuneleri 30.07.2025 üretimlidir (Balıkesir işletmesi). Testler 11.05–08.06.2026 tarihleri arasında %13,5 su oranıyla yapılmıştır (Tablo 13, Şekil 36).
+
+| Özellik | Birim | Referans | 12 µm | 20 µm | 30 µm |
+|---|---|---|---|---|---|
+| Yayılma, 0. dk | mm | 260 | 280 | 280 | 280 |
+| 1 saatlik eğilme | N/mm² | 3,45 (3,29–3,75) | 3,12 (3,02–3,31) [−%10] | 3,29 (3,05–3,54) [−%5] | 3,08 (2,85–3,49) [−%11] |
+| 1 günlük eğilme | N/mm² | 6,91 (6,62–7,25) | 6,20 (6,03–6,44) [−%10] | 6,43 (6,16–6,80) [−%7] | 6,66 (6,25–6,93) [−%4] |
+| 7 günlük eğilme | N/mm² | 6,72 (6,50–6,91) | 7,32 (6,80–7,72) [+%9] | 8,56 (7,92–9,45) [+%27] | 8,31 (8,20–8,44) [+%24] |
+| 1 saatlik basınç | N/mm² | 12,82 (12,46–13,19) | 11,14 (10,22–12,17) [−%13] | 13,41 (12,59–13,97) [+%5] | 13,43 (11,32–15,57) [+%5] |
+| 24 saatlik basınç | N/mm² | 39,02 (38,03–39,59) | 40,16 (38,56–42,70) [+%3] | 39,60 (38,45–41,07) [+%1] | 40,43 (39,29–41,68) [+%4] |
+| 7 günlük basınç | N/mm² | 45,99 (43,75–47,45) | 47,44 (46,67–48,58) [+%3] | 47,20 (44,36–50,05) [+%3] | 48,88 (47,36–50,45) [+%6] |
+| 7 günlük betona yapışma (karot) | N/mm² | 0,69 (0,44–0,93) | 0,51 (0,30–0,74) [−%26] | 0,49 (0,42–0,56)* [−%28] | 0,61 (0,34–1,15) [−%11] |
+| Kılcal su emme (EN 13057) | kg/m²·h⁰·⁵ | 0,37 (0,35–0,39) | 0,30 (0,29–0,32) [−%19] | 0,29 (0,29–0,30) [−%22] | 0,29 (0,28–0,30) [−%22] |
+| 28 günlük betona yapışma (karot) | N/mm² | 0,43 (0,40–0,47) | karotlar alınırken koptu | karotlar alınırken koptu | karotlar alınırken koptu |
+
+: Tablo 13. Groutart Rapid performans test sonuçları (üç test yapanın ortalaması; *iki test yapanın ortalaması)
+
+
+Ambalaj numunelerinde 0. dakika yayılması 280 mm, Referansta 260 mm ölçülmüştür. Erken yaşta eğilme dayanımı ambalaj numunelerinde Referansın %4–11 altındadır; 12 µm'de 1 saatlik basınç dayanımı da %13 düşüktür (11,14 ve 12,82 N/mm²). 24 saatlik ve 7 günlük basınç dayanımı ise tüm ambalajlarda Referansla aynı ya da %3–6 yüksektir. 7 günlük eğilme dayanımı 20 ve 30 µm'de Referanstan %24–27 yüksektir. Kılcal su emme tüm ambalaj numunelerinde Referanstan yaklaşık %20 düşüktür (0,29–0,30 ve 0,37 kg/m²·h⁰·⁵).
+
+Betona yapışma ise ambalaj numunelerinde zayıftır. 7 günlük karot yapışması Referansta 0,69, ambalaj numunelerinde 0,49–0,61 N/mm²'dir; ancak test yapanlar arasındaki dağılım tüm numunelerde çok geniştir (örneğin 30 µm'de 0,34–1,15 N/mm²). 20 µm'de bir test yapanın 7 günlük karotları alınırken kopmuştur. 28. günde Referansta 0,40–0,47 N/mm² ölçülürken 12, 20 ve 30 µm numunelerinin hepsinde, üç test yapanda da karotlar alınırken kopmuştur. Bu, raporun performans açısından en önemli olumsuz bulgusudur.
+
+Ekibin mikroyapı değerlendirmesinde 20 µm en dengeli hidratasyonu göstermişti (Bölüm 4.1); 7 günlük eğilme ve basınç dayanımındaki artış bu bulguyla uyumludur. Ön hidratasyon genellikle işlenebilirliği azaltır [6]. Ambalaj numunelerinde yayılmanın daha yüksek, dayanımın ise korunmuş olması belirgin bir ön hidratasyona işaret etmemektedir. Yapışmadaki düşüş için iki olasılık öne sürülebilir: aynı su oranında daha akıcı olan harcın ara yüzeyde zayıf bir tabaka oluşturması ya da karot alma işleminin kendisi. Bu iki olasılık mevcut verilerle ayırt edilememektedir. Groutart Rapid'de ambalaj kararı, 28 günlük betona yapışma testi tekrarlanmadan verilmemelidir.
+
+
+![Şekil 36. Groutart Rapid – performans sonuçlarının Referansa göre farkı (yayılma hariç)](sekiller/GR_PERF.png){width=16cm}
+
+
 # 5. Sonuçlar
 
-Macunart, İzolatex Plus ve Technopool'un XRD göstergeleri Şekil 35'te, beş ürünün özeti Tablo 12'de verilmiştir.
+Macunart, İzolatex Plus ve Technopool'un XRD göstergeleri Şekil 37'de, beş ürünün özeti Tablo 14'te verilmiştir.
 
 
-![Şekil 35. XRD göstergelerinin (net pik alanı) yaşa ve ambalaj tipine göre değişimi](sekiller/OZET_XRD.png){width=16cm}
+![Şekil 37. XRD göstergelerinin (net pik alanı) yaşa ve ambalaj tipine göre değişimi](sekiller/OZET_XRD.png){width=16cm}
 
 
-| Ürün | Kuru harçta ön hidratasyon | 1–7 gün | 28 gün | Sonuç |
-|---|---|---|---|---|
-| Groutart Rapid* | – | 1 g: 12 µm (kristalin), 20 µm (C-S-H); 7 g: 20 µm (XRD), 30 µm (FTIR) | 12 µm (kristalin), 20 µm (C-S-H) | En dengeli: 20 µm |
-| Mastar 10* | – | 30 µm önde | 30 µm önde; 12 ≈ 20 µm | En dengeli: 30 µm |
-| Macunart | Yok | 1 g: 12 µm ≈ Ref > 20 > 30 µm; 7 g: 12 > 30 ≈ 20 µm > Ref (XRD), FTIR'da fark yok | 12 ≈ 30 µm (XRD), 12 ≈ 20 µm (FTIR) | Olumsuz etki yok |
-| İzolatex Plus | Yok (alçı taşı farkı izlenmeli) | 7 g: 12 µm > Ref > 20 > 30 µm | 30 ≈ 20 > 12 µm ≈ Ref | Olumsuz etki yok |
-| Technopool | Yok | Ref > 12 ≥ 20 µm | Ref ≈ 12 > 20 µm | Ref önde, 20 µm geride |
+| Ürün | Kuru harçta ön hidratasyon | 1–7 gün (mikroyapı) | 28 gün (mikroyapı) | Performans | Sonuç |
+|---|---|---|---|---|---|
+| Groutart Rapid* | – | 1 g: 12 µm (kristalin), 20 µm (C-S-H); 7 g: 20 µm (XRD), 30 µm (FTIR) | 12 µm (kristalin), 20 µm (C-S-H) | Dayanım ≥ Ref, kılcal su emme %20 düşük; 28 g betona yapışma ölçülemedi (karotlar koptu) | Yapışma testi tekrarlanmalı |
+| Mastar 10* | – | 30 µm önde | 30 µm önde; 12 ≈ 20 µm | Sonraki raporda | En dengeli: 30 µm |
+| Macunart | Yok | 1 g: 12 µm ≈ Ref > 20 > 30 µm; 7 g: 12 > 30 ≈ 20 µm > Ref (XRD), FTIR'da fark yok | 12 ≈ 30 µm (XRD), 12 ≈ 20 µm (FTIR) | Sonraki raporda | Olumsuz etki yok |
+| İzolatex Plus | Yok (alçı taşı farkı izlenmeli) | 7 g: 12 µm > Ref > 20 > 30 µm | 30 ≈ 20 > 12 µm ≈ Ref | Sonraki raporda | Olumsuz etki yok |
+| Technopool | Yok | Ref > 12 ≥ 20 µm | Ref ≈ 12 > 20 µm | Ref ile aynı (farklar saçılım içinde) | Olumsuz etki yok |
 
-: Tablo 12. Ürün bazında özet (*önceki rapordan; bu ürünlerin kuru harç ölçümü raporda yoktur)
+: Tablo 14. Ürün bazında özet (*mikroyapı sonuçları önceki rapordan; bu ürünlerin kuru harç ölçümü raporda yoktur)
 
 Macunart, İzolatex Plus ve Technopool kuru harçlarının hiçbirinde etrenjit ya da portlandit oluşmamış ve alit korunmuştur; Macunart'ta FTIR sonuçları da aynı yöndedir. Bununla birlikte XRD kristalin fazları genellikle yaklaşık %1'in üzerinde saptayabildiğinden, nemden en çok etkilenen C₃A ve serbest kireçteki yüzeysel değişimler [7] ile amorf ön hidratasyon ürünleri bu yöntemle görülmeyebilir.
 
 Ambalajın hidratasyona etkisi ürüne göre değişmektedir. Bütün ürünlerde kötü sonuç veren tek bir ambalaj tipi olmadığı gibi film kalınlığı arttıkça sonuçların iyileştiği bir eğilim de görülmemiştir. Bu sonuç, WVTR'nin film kalınlığıyla her zaman ters orantılı olmadığı bilgisiyle [9] birlikte, torbaların bariyer performansının kalınlık yerine ölçülmüş WVTR değerleriyle karşılaştırılması gerektiğini göstermektedir. Numuneler arasındaki farkların bir kısmı numune hazırlama ve ölçüm değişkenliğinden de kaynaklanıyor olabilir.
 
-Referansın her yaşta önde olduğu tek ürün Technopool'dur ve bu üründe 20 µm 28. günde de geride kalmıştır.
+Mikroyapıda Referansın her yaşta önde olduğu tek ürün Technopool'dur. Ancak bu fark performans testlerine yansımamış, 12 ve 20 µm ambalajlarda çekme dayanımı, açık zaman ve esneklik Referansla aynı düzeyde kalmıştır.
 
-Projenin hedefi açısından ara bulgular şöyledir. Macunart ve İzolatex Plus'ta 12 ve 20 µm ambalajların, 2 yıllık depolamaya karşılık kabul edilen yaşlandırmadan sonra ön hidratasyona yol açtığını gösteren mineralojik bir bulgu yoktur; bu iki üründe mikroyapı verileri ambalaj bariyerinin revize edilmesini gerektirmemektedir. Technopool ise ambalaj bariyerinin yeniden değerlendirilmesi gerekebilecek tek üründür ve bu üründe karar performans testlerine göre verilmelidir. 2025 çalışmasında neme en duyarlı ürünler CAC içeren ikili ve üçlü sistemler olmuştu. Bu çalışmada ise CAC içeren Groutart Rapid ve Mastar 10'da olumsuz bir etki görülmemiş, Referansın gerisinde kalan ürün tekli bağlayıcılı Technopool olmuştur. Bu nedenle bariyer değerlendirmesi bağlayıcı tipine göre değil, ürün bazında yapılmalıdır. Groutart Rapid ve Mastar 10'da kuru harç ölçümü bulunmadığı da göz önünde bulundurulmalıdır.
+Projenin hedefi açısından ara bulgular şöyledir. Macunart ve İzolatex Plus'ta 12 ve 20 µm ambalajların, 2 yıllık depolamaya karşılık kabul edilen yaşlandırmadan sonra ön hidratasyona yol açtığını gösteren mineralojik bir bulgu yoktur; bu iki üründe mikroyapı verileri ambalaj bariyerinin revize edilmesini gerektirmemektedir. Technopool'da mikroyapıda görülen gecikme performansa yansımadığından bu üründe de revizyon gerekmemektedir. Performans açısından tek olumsuz bulgu, CAC içeren Groutart Rapid'in betona yapışmasında görülmüştür; ambalaj numunelerinde 28 günlük yapışma ölçülememiştir. Ekibin 2025 çalışmasında da neme en duyarlı ürünler CAC içeren ikili ve üçlü sistemler olmuştu. Groutart Rapid'de bu bulgunun nedeni netleşmeden ambalaj kararı verilmemeli, Mastar 10'un performans sonuçları da aynı açıdan değerlendirilmelidir. Groutart Rapid ve Mastar 10'da kuru harç ölçümü bulunmadığı da göz önünde bulundurulmalıdır.
 
-Sonuçlar henüz iklim profiline göre ayrıştırılamamaktadır. Numunelerin hangi profile tabi tutulduğu kayıtlarda yer almamakta ve bu raporda her ürün için tek bir yaşlandırma süresi bulunmaktadır. Farklı pazarlar için SKT önerisi verebilmek amacıyla her ürünün sıcak ve soğuk profillerde ayrı ayrı ve birden fazla yaşlandırma süresinde test edilmesi gerekir. SKT kararı ayrıca Tablo 5'teki performans testlerinin Referansla karşılaştırmalı sonuçlarına dayanacaktır.
+Sonuçlar henüz iklim profiline göre ayrıştırılamamaktadır. Numunelerin hangi profile tabi tutulduğu kayıtlarda yer almamakta ve bu raporda her ürün için tek bir yaşlandırma süresi bulunmaktadır. Farklı pazarlar için SKT önerisi verebilmek amacıyla her ürünün sıcak ve soğuk profillerde ayrı ayrı ve birden fazla yaşlandırma süresinde test edilmesi gerekir. SKT kararı ayrıca Tablo 5'teki performans testlerinin Referansla karşılaştırmalı sonuçlarına dayanacaktır; Mastar 10, Macunart ve İzolatex Plus'ın sonuçları sonraki raporda verilecektir.
 
 # 6. Öneriler ve Gelecek Çalışmalar
 
@@ -709,6 +769,7 @@ Sonuçlar henüz iklim profiline göre ayrıştırılamamaktadır. Numunelerin h
 - Tüm yaşlarda aynı durdurma talimatı (AG_YK_TL_0397) uygulanmalıdır. Literatürde öne çıkan izopropanol ile solvent değişimi [14, 15] talimatla karşılaştırmalı olarak denenebilir.
 - Numune ve dosya adlandırması ölçüm sırasında kontrol edilmelidir; bu çalışmada iki ölçümün yaşı dosya adından farklı çıkmıştır (İzolatex Plus 9844 ve 9880).
 - Macunart Referans 7 günlük XRD ölçümü tekrarlanmalıdır.
+- Groutart Rapid'in 28 günlük betona yapışma testi tekrarlanmalı, karot alma sırasındaki kopmanın yeri (harç, ara yüzey ya da beton) kayda geçirilmeli ve testler Referansla aynı yayılma değerinde yapılmalıdır.
 
 # Kaynakça
 
