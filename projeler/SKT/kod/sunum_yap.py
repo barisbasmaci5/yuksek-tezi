@@ -133,38 +133,35 @@ for i, (bas, det) in enumerate(plan):
 
 # ======================= SAYFA 2: SONUÇLAR =======================
 baslik(s2, 'Ara sonuçlar: mikroyapı ve performans')
-bolum(s2, X0, 1.98, 'Öne çıkan sayılar')
-tiles = [('3 / 3', 'üründe kuru harçta ön hidratasyon görülmedi', True),
-         ('103', 'XRD ve FTIR ölçümü değerlendirildi', False),
-         ('±%6', 'Technopool\'da kuru ve ıslak çekme farkı (saçılım içinde)', False),
-         ('%20', 'Groutart Rapid\'de daha düşük kılcal su emme', False)]
+bolum(s2, X0, 1.98, 'Öne çıkan sonuçlar')
+tiles = [('3 / 3', 'üründe kuru harçta ön hidratasyon görülmedi', NAVY, WHITE, PALE),
+         ('±%6', 'Technopool\'da kuru ve ıslak çekme farkı (saçılım içinde)', LIGHT, NAVY, GRAY),
+         ('%20', 'Groutart Rapid\'de daha düşük kılcal su emme', LIGHT, NAVY, GRAY),
+         ('Koptu', 'Groutart Rapid\'de 28 günlük yapışma karotları', RGBColor(0xFB, 0xEE, 0xDC), AMBER, GRAY)]
 tw2 = (XW - 3 * 0.25) / 4
-for i, (sayi, acik, koyu) in enumerate(tiles):
+for i, (sayi, acik, zemin, rs, ra) in enumerate(tiles):
     x = X0 + i * (tw2 + 0.25)
-    kutu(s2, x, 2.34, tw2, 1.12, fill=NAVY if koyu else LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Sayı ' + sayi, radius=0.08)
-    yazi(s2, x + 0.15, 2.40, tw2 - 0.30, 1.02, [[(sayi, 30, True, WHITE if koyu else NAVY, False)], [(acik, 11, False, PALE if koyu else GRAY, False)]],
-         anchor=MSO_ANCHOR.TOP, ad='Sayı metni ' + sayi)
-bolum(s2, X0, 3.62, 'Ürün bazında sonuç')
+    kutu(s2, x, 2.34, tw2, 1.12, fill=zemin, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Sonuç kutusu ' + sayi, radius=0.08)
+    yazi(s2, x + 0.15, 2.40, tw2 - 0.30, 1.02, [[(sayi, 30, True, rs, False)], [(acik, 11, False, ra, False)]], ad='Sonuç kutusu metni ' + sayi)
+bolum(s2, X0, 3.52, 'Ürün bazında sonuçlar')
 urunler = [
- (GREEN, 'Macunart', 'Mikroyapı', 'Olumsuz etki yok. 12 µm her yaşta Referansla aynı ya da üstünde.'),
- (GREEN, 'İzolatex Plus', 'Mikroyapı', 'Olumsuz etki yok. 28. günde tüm ambalajlar Referansla aynı ya da üstünde.'),
- (GREEN, 'Technopool', 'Mikroyapı + performans', 'Mikroyapıda Referans önde; yapışma, açık zaman ve esneklik Referansla aynı.'),
- (GRI, 'Mastar 10', 'Mikroyapı', 'En dengeli hidratasyon 30 µm\'de. Performans verisi bekleniyor.'),
- (AMBER, 'Groutart Rapid', 'Mikroyapı + performans', 'Dayanım ≥ Referans; 28 günlük betona yapışma ölçülemedi (karotlar koptu).'),
+ (GREEN, 'Macunart', 'Mikroyapı', 'Kuru harçta ön hidratasyon yok. 1. günde 20 ve 30 µm\'de portlandit yaklaşık yarı düzeyde; fark 7. günde kapandı. 12 µm her yaşta Referansla aynı ya da üstünde.'),
+ (GREEN, 'İzolatex Plus', 'Mikroyapı', 'Kuru harçta ön hidratasyon yok. 7. günde 12 µm > Referans > 20 > 30 µm; 28. günde tüm ambalajlar Referansla aynı ya da üstünde.'),
+ (GREEN, 'Technopool', 'Mikroyapı + performans', 'Mikroyapıda Referans her yaşta önde, ancak performansta fark yok: 28 günlük kuru çekme 1,88 / 1,96 / 1,77 N/mm² (Ref / 12 / 20 µm); açık zaman ve esneklik aynı.'),
+ (GRI, 'Mastar 10', 'Mikroyapı', 'En dengeli hidratasyon 30 µm\'de; 12 ve 20 µm birbirine yakın. Referans ambalaj test edilmedi, performans sonuçları henüz yok.'),
+ (AMBER, 'Groutart Rapid', 'Mikroyapı + performans', '24 saatlik ve 7 günlük basınç ≥ Referans; 7 günlük eğilme 20 ve 30 µm\'de %24–27 yüksek. 28 günlük betona yapışma yeni torbalarda ölçülemedi (karotlar koptu).'),
 ]
-rh2, y0 = 0.42, 3.98
+rh2, y0 = 0.48, 3.88
 for i, (renk, ad, kapsam, bulgu) in enumerate(urunler):
     y = y0 + i * rh2
     if i % 2 == 0: kutu(s2, X0, y, XW, rh2, fill=ZEBRA, ad=f'Satır zemini {i+1}')
-    kutu(s2, X0 + 0.12, y + 0.145, 0.13, 0.13, fill=renk, sekil=MSO_SHAPE.OVAL, ad=f'Durum {ad}')
-    yazi(s2, X0 + 0.36, y, 1.45, rh2, [[(ad, 13, True, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Ürün {ad}')
-    yazi(s2, X0 + 1.85, y, 1.75, rh2, [[(kapsam, 11, False, GRAY, True)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Kapsam {ad}')
-    yazi(s2, X0 + 3.62, y, XW - 3.70, rh2, [[(bulgu, 12, False, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Bulgu {ad}')
+    kutu(s2, X0 + 0.12, y + 0.175, 0.13, 0.13, fill=renk, sekil=MSO_SHAPE.OVAL, ad=f'Durum {ad}')
+    yazi(s2, X0 + 0.36, y, 1.75, rh2, [[(ad, 13, True, INK, False)], [(kapsam, 10, False, GRAY, True)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Ürün {ad}')
+    yazi(s2, X0 + 2.15, y, XW - 2.25, rh2, [[(bulgu, 11, False, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Bulgu {ad}')
 yazi(s2, X0, y0 + 5 * rh2 + 0.02, XW, 0.25, [[('● ', 10, False, GREEN, False), ('olumsuz etki yok    ', 10, False, GRAY, False),
      ('● ', 10, False, AMBER, False), ('ek test gerekli    ', 10, False, GRAY, False), ('● ', 10, False, GRI, False), ('değerlendirme sürüyor', 10, False, GRAY, False)]], ad='Lejant')
-kutu(s2, X0, 6.36, XW, 0.70, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Sonuç bandı', radius=0.12)
-yazi(s2, X0 + 0.2, 6.39, XW - 0.4, 0.64,
-     [[('Sonuç: ', 12, True, NAVY, False), ('Yeni torbalar ön hidratasyona yol açmadı; bariyer revizyonu gerekmiyor. Groutart Rapid\'de karar yapışma testine bağlı.', 12, False, INK, False)],
-      [('Sonraki adım: ', 12, True, NAVY, False), ('Groutart Rapid yapışma testinin tekrarı · torba su buharı geçirgenliği (WVTR) · iklim profiline göre SKT', 12, False, INK, False)]],
-     anchor=MSO_ANCHOR.MIDDLE, ad='Sonuç metni')
+kutu(s2, X0, 6.62, XW, 0.42, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Genel sonuç bandı', radius=0.2)
+yazi(s2, X0 + 0.2, 6.62, XW - 0.4, 0.42,
+     [[('Genel sonuç: ', 12, True, NAVY, False), ('Yeni torbalar ön hidratasyona yol açmadı. Performansta tek belirgin olumsuz sonuç Groutart Rapid\'in betona yapışmasıdır.', 12, False, INK, False)]],
+     anchor=MSO_ANCHOR.MIDDLE, ad='Genel sonuç metni')
 p.save(out); print('ok')
