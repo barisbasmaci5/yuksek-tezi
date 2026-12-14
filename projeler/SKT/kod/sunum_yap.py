@@ -117,7 +117,7 @@ for i, (ad, renk, rozet, satirlar) in enumerate([
     yazi(s1, 0, 0, 0, 0, [[(rozet, 10, True, WHITE, False)]], align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, shape=c)
     yazi(s1, px + 0.80, y + 0.05, pw - 0.88, 0.68, [[(ad, 13, True, INK, False)]] + [[(t, 11, False, GRAY, False)] for t in satirlar],
          anchor=MSO_ANCHOR.MIDDLE, ad='Profil metni ' + ad)
-yazi(s1, px, 5.48, pw, 0.28, [[('Kraft torba · 24 saatlik döngü · 45 gün ≈ 2 yıl depolama', 11, True, TEAL, False)]], ad='Döngü notu')
+yazi(s1, px, 5.48, pw, 0.28, [[('Atlas iklim simülasyon cihazı · 24 saatlik döngü · 45 gün ≈ 2 yıl', 11, True, TEAL, False)]], ad='Döngü notu')
 # Test planı
 bolum(s1, X0, 6.02, 'Test planı')
 plan = [('Kuru harç', 'XRD ve FTIR ile ön hidratasyon kontrolü'),
@@ -132,8 +132,8 @@ for i, (bas, det) in enumerate(plan):
     yazi(s1, x + 0.56, 6.37, bw - 0.64, 0.64, [[(bas, 13, True, INK, False)], [(det, 11, False, GRAY, False)]], anchor=MSO_ANCHOR.MIDDLE, ad='Plan metni ' + bas)
 
 # ======================= SAYFA 2: SONUÇLAR =======================
-baslik(s2, 'Sonuçlar: 2 yıllık depolama simülasyonu sonrası')
-yazi(s2, X0, 1.95, XW, 0.36, [[('Soru: ', 13, True, NAVY, False), ('Yeni torbada 2 yıl bekleyen ürün, mevcut Kalekim ambalajındaki (Referans) ürün kadar iyi mi?', 13, False, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad='Soru')
+baslik(s2, 'Sonuçlar: Atlas cihazında 45 günlük iklim simülasyonu (≈ 2 yıl) sonrası')
+yazi(s2, X0, 1.95, XW, 0.36, [[('Soru: ', 13, True, NAVY, False), ('2 yıllık depolamanın simüle edildiği yeni torbadaki ürün, mevcut Kalekim ambalajındaki (Referans) ürün kadar iyi mi?', 13, False, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad='Soru')
 YES = RGBColor(0xE3, 0xF1, 0xE4); EQ = RGBColor(0xE6, 0xEC, 0xF3); LOW = RGBColor(0xFB, 0xEE, 0xDC); NA = RGBColor(0xF1, 0xF2, 0xF4)
 ST = {'iyi': (YES, GREEN), 'esit': (EQ, NAVY), 'dusuk': (LOW, AMBER), 'yok': (NA, GRI)}
 cols = [('Ürün', 1.75), ('Ön hidratasyon (XRD/FTIR)', 1.80), ('Dayanım', 1.80), ('Yapışma', 1.80), ('Öne çıkan', 2.50)]
