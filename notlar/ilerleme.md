@@ -23,6 +23,9 @@ Her oturum sonunda güncellenir. En yeni kayıt en üstte.
 
 ## Oturum kayıtları
 
+### 2026-12-14
+- C-S-H (yumurta kabuğu) çalışması için "Devam Eden Projeler" biçiminde tek sayfalık özet slayt: `sunumlar/CSH_Calismasi_Ozet_Slayt.pptx` (üretici betik `scripts/csh-ozet-slayt.py`). Bulgular sütununda yalnızca ticari C-S-H ön çalışmasının rapordaki sonuçları ve mevcut durum var; yumurta kabuğu C-S-H sonucu yok.
+
 ### 2026-12-03
 - ASES özeti için yerel benzerlik kontrolü (6 kelimelik dizi): öğrencinin kendi Drive taslaklarıyla TR %27, EN %25 örtüşme; BAP ile %2; web'de birebir eşleşme bulunmadı. Turnitin ve yapay zekâ tespiti yapılamadı (erişim yok). Eski taslak başka kongrede yayımlandıysa kendinden intihal riski — öğrenciye soruldu.
 
