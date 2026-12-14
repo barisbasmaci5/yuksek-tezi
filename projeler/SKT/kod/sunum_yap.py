@@ -1,105 +1,170 @@
-import sys, copy
+import sys
 from pptx import Presentation
-from pptx.util import Inches, Pt, Emu
+from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
 from pptx.enum.shapes import MSO_SHAPE
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 src, out = sys.argv[1], sys.argv[2]
-p = Presentation(src); s = p.slides[0]
+p = Presentation(src)
 NAVY = RGBColor(0x1B, 0x38, 0x60); TEAL = RGBColor(0x21, 0x62, 0x80); LIGHT = RGBColor(0xEA, 0xF0, 0xF6)
-GRAY = RGBColor(0x55, 0x5B, 0x66); INK = RGBColor(0x1F, 0x23, 0x2B); WHITE = RGBColor(0xFF, 0xFF, 0xFF)
+ZEBRA = RGBColor(0xF4, 0xF7, 0xFA); GRAY = RGBColor(0x55, 0x5B, 0x66); INK = RGBColor(0x1F, 0x23, 0x2B)
+WHITE = RGBColor(0xFF, 0xFF, 0xFF); PALE = RGBColor(0xC9, 0xD6, 0xE6)
 GREEN = RGBColor(0x2E, 0x7D, 0x32); AMBER = RGBColor(0xC7, 0x77, 0x00); GRI = RGBColor(0x8A, 0x91, 0x9C)
-F = 'Calibri'
-# içerik görselini kaldır
-for sh in list(s.shapes):
-    if sh.name == 'Resim 2': sh._element.getparent().remove(sh._element)
-def set_runs(sh, satirlar):
-    """mevcut biçimi koruyarak paragraf metinlerini değiştir"""
-    tf = sh.text_frame
-    for i, para in enumerate(tf.paragraphs):
-        if i < len(satirlar) and para.runs:
-            para.runs[0].text = satirlar[i]
-            for r in para.runs[1:]: r.text = ''
-for sh in s.shapes:
-    if not sh.has_text_frame: continue
-    t = sh.text_frame.text
-    if t.startswith('Mevcut Durum'): set_runs(sh, ['Mevcut Durum:', 'Devam eden'])
-    elif t.startswith('Çalışma Ekibi'): set_runs(sh, ['Çalışma Ekibi:', '   Kalekim Ar-Ge'])
-    elif t.strip().startswith('2025 - 2026'): set_runs(sh, ['2026'])
-# notları temizle
-if s.has_notes_slide: s.notes_slide.notes_text_frame.text = ''
+COLD = RGBColor(0x2A, 0x78, 0xD6); HOT = RGBColor(0xD9, 0x59, 0x26)
+F = 'Calibri'; X0, XW = 3.40, 9.65
+PNS = '{http://schemas.openxmlformats.org/presentationml/2006/main}'
 
-def kutu(x, y, w, h, fill=None, line=None, sekil=MSO_SHAPE.RECTANGLE, ad=None, radius=0.08):
+def cerceve(s):
+    for sh in list(s.shapes):
+        if sh.name == 'Resim 2': sh._element.getparent().remove(sh._element)
+    def set_runs(sh, satirlar):
+        for i, para in enumerate(sh.text_frame.paragraphs):
+            if i < len(satirlar) and para.runs:
+                para.runs[0].text = satirlar[i]
+                for r in para.runs[1:]: r.text = ''
+    for sh in s.shapes:
+        if not sh.has_text_frame: continue
+        t = sh.text_frame.text
+        if t.startswith('Mevcut Durum'): set_runs(sh, ['Mevcut Durum:', 'Devam eden'])
+        elif t.startswith('Çalışma Ekibi'): set_runs(sh, ['Çalışma Ekibi:', '   Kalekim Ar-Ge'])
+        elif t.strip().startswith('2025 - 2026'): set_runs(sh, ['2026'])
+    if s.has_notes_slide: s.notes_slide.notes_text_frame.text = ''
+
+def kutu(s, x, y, w, h, fill=None, line=None, sekil=MSO_SHAPE.RECTANGLE, ad=None, radius=0.08):
     sh = s.shapes.add_shape(sekil, Inches(x), Inches(y), Inches(w), Inches(h))
     if sekil == MSO_SHAPE.ROUNDED_RECTANGLE: sh.adjustments[0] = radius
     if fill is None: sh.fill.background()
     else: sh.fill.solid(); sh.fill.fore_color.rgb = fill
     if line is None: sh.line.fill.background()
     else: sh.line.color.rgb = line; sh.line.width = Pt(0.75)
-    st = sh._element.find('{http://schemas.openxmlformats.org/presentationml/2006/main}style')
+    st = sh._element.find(PNS + 'style')
     if st is not None: sh._element.remove(st)
     if ad: sh.name = ad
     return sh
-def yazi(x, y, w, h, parcalar, align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP, ad=None, shape=None, margin=0.0):
-    """parcalar: [[(metin, boyut, kalın, renk, italik), ...], ...] — her iç liste bir paragraf"""
+
+def yazi(s, x, y, w, h, parcalar, align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP, ad=None, shape=None, margin=0.0, bosluk=0):
     sh = shape or s.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
     tf = sh.text_frame; tf.word_wrap = True; tf.vertical_anchor = anchor
     tf.margin_left = tf.margin_right = Inches(margin); tf.margin_top = tf.margin_bottom = Inches(0.02)
     for i, para in enumerate(parcalar):
         pg = tf.paragraphs[0] if i == 0 else tf.add_paragraph()
         pg.alignment = align
+        if bosluk: pg.space_after = Pt(bosluk)
         for metin, boy, kalin, renk, ital in para:
             r = pg.add_run(); r.text = metin; f = r.font
             f.name = F; f.size = Pt(boy); f.bold = kalin; f.italic = ital; f.color.rgb = renk
     if ad: sh.name = ad
     return sh
-X0, XW = 3.40, 9.65   # içerik alanı
-# başlık
-yazi(X0, 1.00, XW, 0.50, [[('Ambalaj Yapısının Raf Ömrüne (SKT) Etkisi', 26, True, NAVY, False)]], align=PP_ALIGN.CENTER, ad='Başlık')
-yazi(X0, 1.50, XW, 0.32, [[('Farklı iklim koşullarında ambalaj optimizasyonu — ara sonuçlar', 14, False, GRAY, True)]], align=PP_ALIGN.CENTER, ad='Alt başlık')
-# 1) nasıl çalışıldı
-yazi(X0, 1.98, 4, 0.30, [[('Nasıl çalışıldı?', 15, True, NAVY, False)]], ad='Bölüm 1')
-adim = [('5 ürün, 4 ambalaj', 'Referans + 12, 20 ve 30 µm torba'),
-        ('Yaşlandırma', 'Soğuk ve sıcak iklim profili; 45 gün ≈ 2 yıl'),
-        ('Mikroyapı', 'XRD ve FTIR: kuru harç ile 1, 7, 28 gün'),
-        ('Performans', 'Yapışma, dayanım, su emme; Referansla kıyas')]
-bw, gap = 2.18, 0.31
-for i, (bas, det) in enumerate(adim):
-    x = X0 + i * (bw + gap)
-    k = kutu(x, 2.34, bw, 0.92, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad=f'Adım {i+1}')
-    c = kutu(x + 0.12, 2.48, 0.34, 0.34, fill=NAVY, sekil=MSO_SHAPE.OVAL, ad=f'Adım {i+1} no')
-    yazi(0, 0, 0, 0, [[(str(i + 1), 13, True, WHITE, False)]], align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, shape=c)
-    yazi(x + 0.55, 2.42, bw - 0.62, 0.80, [[(bas, 13, True, INK, False)], [(det, 11, False, GRAY, False)]], ad=f'Adım {i+1} metin')
-    if i < 3:
-        a = kutu(x + bw + 0.07, 2.68, 0.17, 0.24, fill=TEAL, sekil=MSO_SHAPE.CHEVRON, ad=f'Ok {i+1}')
-# 2) ne bulundu
-yazi(X0, 3.46, 4, 0.30, [[('Ne bulundu?', 15, True, NAVY, False)]], ad='Bölüm 2')
-kart = kutu(X0, 3.82, 2.75, 2.25, fill=NAVY, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Ana bulgu kartı', radius=0.06)
-yazi(X0 + 0.2, 3.92, 2.35, 2.05, [[('3 / 3', 40, True, WHITE, False)],
-                                  [('üründe kuru harçta ön hidratasyon görülmedi', 14, True, WHITE, False)],
-                                  [('Macunart, İzolatex Plus ve Technopool; XRD ve FTIR', 11, False, RGBColor(0xC9, 0xD6, 0xE6), False)]], anchor=MSO_ANCHOR.MIDDLE, ad='Ana bulgu metni')
+
+def baslik(s, alt):
+    yazi(s, X0, 1.00, XW, 0.50, [[('Ambalaj Yapısının Raf Ömrüne (SKT) Etkisi', 26, True, NAVY, False)]], align=PP_ALIGN.CENTER, ad='Başlık')
+    yazi(s, X0, 1.50, XW, 0.32, [[(alt, 14, False, GRAY, True)]], align=PP_ALIGN.CENTER, ad='Alt başlık')
+
+def bolum(s, x, y, metin, w=4.5):
+    yazi(s, x, y, w, 0.30, [[(metin, 15, True, NAVY, False)]], ad='Bölüm ' + metin)
+
+s1, s2 = p.slides[0], p.slides[1]
+for s in (s1, s2): cerceve(s)
+
+# ======================= SAYFA 1: PROJE =======================
+baslik(s1, 'Farklı iklim koşullarında ambalaj optimizasyonu — proje tanımı ve deney planı')
+cw = (XW - 0.30) / 2
+# Neden / Amaç kartları
+for i, (bas, govde) in enumerate([
+    ('Neden bu proje?', [
+        [('2025 raf ömrü çalışmasında, orijinal ambalajında bekleyen ürünlerde raf süresi uzadıkça performans düştü; CAC içeren ürünlerde 6–12. ayda taşlaşma görüldü.', 12, False, INK, False)],
+        [('Öneri: nem bariyeri artırılmış ambalaj.', 12, True, INK, False)]]),
+    ('Amaç ve beklenen çıktılar', [
+        [('Farklı iklimlerde ürün stabilitesini artırmak ve SKT\'yi uzatmak için ambalaj yapısını optimize etmek.', 12, False, INK, False)],
+        [('Çıktılar: pazarlara göre daha dayanıklı ürün, daha az kalite kaybı, daha uzun SKT; ticarileşme ve akademik yayın.', 12, False, INK, False)]])]):
+    x = X0 + i * (cw + 0.30)
+    kutu(s1, x, 2.00, cw, 1.30, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Kart ' + bas, radius=0.06)
+    yazi(s1, x + 0.18, 2.07, cw - 0.36, 0.30, [[(bas, 14, True, NAVY, False)]], ad='Kart başlığı ' + bas)
+    yazi(s1, x + 0.18, 2.38, cw - 0.36, 0.85, govde, ad='Kart metni ' + bas, bosluk=2)
+# Ürün–ambalaj matrisi
+tx, tw = X0, 5.45
+bolum(s1, tx, 3.40, 'Ürünler ve ambalajlar')
+urun = [('Groutart Rapid', 'Grout harcı · ikili', '✓✓✓✓'), ('Mastar 10', 'Tesviye şapı · üçlü', '–✓✓✓'),
+        ('Macunart', 'Yüzey macunu', '✓✓✓✓'), ('İzolatex Plus', 'Su yalıtım harcı · tekli', '✓✓✓✓'),
+        ('Technopool', 'Yapıştırıcı · tekli', '✓✓✓–')]
+cols = [('Ürün', 1.35), ('Tip · bağlayıcı', 1.98), ('Ref', 0.53), ('12 µm', 0.53), ('20 µm', 0.53), ('30 µm', 0.53)]
+rh, ty = 0.33, 3.76
+x = tx
+for ad, w in cols:
+    yazi(s1, x, ty, w, rh, [[(ad, 11, True, WHITE, False)]], align=PP_ALIGN.LEFT if ad in ('Ürün', 'Tip · bağlayıcı') else PP_ALIGN.CENTER,
+         anchor=MSO_ANCHOR.MIDDLE, shape=kutu(s1, x, ty, w, rh, fill=NAVY, ad='Tablo başlık ' + ad), margin=0.06)
+    x += w
+for r, (ad, tip, isaret) in enumerate(urun):
+    y = ty + (r + 1) * rh
+    if r % 2 == 1: kutu(s1, tx, y, tw, rh, fill=ZEBRA, ad=f'Tablo zemin {r+1}')
+    hucre = [ad, tip] + list(isaret)
+    x = tx
+    for j, (c, (_, w)) in enumerate(zip(hucre, cols)):
+        renk = GREEN if c == '✓' else (GRI if c == '–' else INK)
+        yazi(s1, x, y, w, rh, [[(c, 12 if j < 2 else 13, j == 0, renk, False)]],
+             align=PP_ALIGN.LEFT if j < 2 else PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, margin=0.06, ad=f'Hücre {r+1}-{j+1}')
+        x += w
+yazi(s1, tx, ty + 6 * rh + 0.03, tw, 0.25, [[('Ambalajlar: Referans = Kalekim\'in mevcut torbası; 12, 20 ve 30 µm iç filmli torbalar', 10, False, GRAY, True)]], ad='Tablo notu')
+# İklim profilleri
+px, pw = X0 + tw + 0.30, XW - tw - 0.30
+bolum(s1, px, 3.40, 'İklim profilleri')
+for i, (ad, renk, rozet, satirlar) in enumerate([
+    ('Soğuk profil', COLD, '−15 °C', ['Moskova ve Fransa\'nın soğuk bölgeleri', '−15 ile 20 °C · %75–90 bağıl nem · yağış']),
+    ('Sıcak profil', HOT, '45 °C', ['Nairobi, Duhok ve Trablus', '0 ile 45 °C · %20–80 bağıl nem · yağış'])]):
+    y = 3.76 + i * 0.86
+    kutu(s1, px, y, pw, 0.76, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Profil ' + ad, radius=0.1)
+    c = kutu(s1, px + 0.12, y + 0.10, 0.56, 0.56, fill=renk, sekil=MSO_SHAPE.OVAL, ad='Rozet ' + ad)
+    yazi(s1, 0, 0, 0, 0, [[(rozet, 10, True, WHITE, False)]], align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, shape=c)
+    yazi(s1, px + 0.80, y + 0.05, pw - 0.88, 0.68, [[(ad, 13, True, INK, False)]] + [[(t, 11, False, GRAY, False)] for t in satirlar],
+         anchor=MSO_ANCHOR.MIDDLE, ad='Profil metni ' + ad)
+yazi(s1, px, 5.48, pw, 0.28, [[('Kraft torba · 24 saatlik döngü · 45 gün ≈ 2 yıl depolama', 11, True, TEAL, False)]], ad='Döngü notu')
+# Test planı
+bolum(s1, X0, 6.02, 'Test planı')
+plan = [('Kuru harç', 'XRD ve FTIR ile ön hidratasyon kontrolü'),
+        ('Hidrate numune', 'XRD ve FTIR ile 1, 7 ve 28. gün hidratasyon takibi'),
+        ('Performans', 'Ürün standardına göre, Referansla karşılaştırmalı; 3 test yapan')]
+bw = (XW - 2 * 0.25) / 3
+for i, (bas, det) in enumerate(plan):
+    x = X0 + i * (bw + 0.25)
+    kutu(s1, x, 6.36, bw, 0.66, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Plan ' + bas, radius=0.1)
+    c = kutu(s1, x + 0.12, 6.52, 0.34, 0.34, fill=NAVY, sekil=MSO_SHAPE.OVAL, ad='Plan no ' + bas)
+    yazi(s1, 0, 0, 0, 0, [[(str(i + 1), 13, True, WHITE, False)]], align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, shape=c)
+    yazi(s1, x + 0.56, 6.37, bw - 0.64, 0.64, [[(bas, 13, True, INK, False)], [(det, 11, False, GRAY, False)]], anchor=MSO_ANCHOR.MIDDLE, ad='Plan metni ' + bas)
+
+# ======================= SAYFA 2: SONUÇLAR =======================
+baslik(s2, 'Ara sonuçlar: mikroyapı ve performans')
+bolum(s2, X0, 1.98, 'Öne çıkan sayılar')
+tiles = [('3 / 3', 'üründe kuru harçta ön hidratasyon görülmedi', True),
+         ('103', 'XRD ve FTIR ölçümü değerlendirildi', False),
+         ('±%6', 'Technopool\'da kuru ve ıslak çekme farkı (saçılım içinde)', False),
+         ('%20', 'Groutart Rapid\'de daha düşük kılcal su emme', False)]
+tw2 = (XW - 3 * 0.25) / 4
+for i, (sayi, acik, koyu) in enumerate(tiles):
+    x = X0 + i * (tw2 + 0.25)
+    kutu(s2, x, 2.34, tw2, 1.12, fill=NAVY if koyu else LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Sayı ' + sayi, radius=0.08)
+    yazi(s2, x + 0.15, 2.40, tw2 - 0.30, 1.02, [[(sayi, 30, True, WHITE if koyu else NAVY, False)], [(acik, 11, False, PALE if koyu else GRAY, False)]],
+         anchor=MSO_ANCHOR.TOP, ad='Sayı metni ' + sayi)
+bolum(s2, X0, 3.62, 'Ürün bazında sonuç')
 urunler = [
- (GREEN, 'Macunart', 'Olumsuz etki yok. 12 µm her yaşta Referansla aynı ya da üstünde.'),
- (GREEN, 'İzolatex Plus', 'Olumsuz etki yok. 28. günde tüm ambalajlar Referansla aynı ya da üstünde.'),
- (GREEN, 'Technopool', 'Mikroyapıda Referans önde, ancak yapışma ve esneklik Referansla aynı.'),
- (GRI, 'Mastar 10', 'En dengeli hidratasyon 30 µm\'de. Performans verisi bekleniyor.'),
- (AMBER, 'Groutart Rapid', 'Dayanım Referansla aynı ya da yüksek, su emme %20 düşük. 28 günlük betona yapışma ölçülemedi (karotlar koptu).'),
+ (GREEN, 'Macunart', 'Mikroyapı', 'Olumsuz etki yok. 12 µm her yaşta Referansla aynı ya da üstünde.'),
+ (GREEN, 'İzolatex Plus', 'Mikroyapı', 'Olumsuz etki yok. 28. günde tüm ambalajlar Referansla aynı ya da üstünde.'),
+ (GREEN, 'Technopool', 'Mikroyapı + performans', 'Mikroyapıda Referans önde; yapışma, açık zaman ve esneklik Referansla aynı.'),
+ (GRI, 'Mastar 10', 'Mikroyapı', 'En dengeli hidratasyon 30 µm\'de. Performans verisi bekleniyor.'),
+ (AMBER, 'Groutart Rapid', 'Mikroyapı + performans', 'Dayanım ≥ Referans; 28 günlük betona yapışma ölçülemedi (karotlar koptu).'),
 ]
-yx, yw, rh = X0 + 2.98, XW - 2.98, 0.45
-for i, (renk, ad, bulgu) in enumerate(urunler):
-    y = 3.82 + i * rh
-    if i % 2 == 0: kutu(yx, y, yw, rh, fill=RGBColor(0xF4, 0xF7, 0xFA), ad=f'Satır zemini {i+1}')
-    kutu(yx + 0.12, y + 0.16, 0.13, 0.13, fill=renk, sekil=MSO_SHAPE.OVAL, ad=f'Durum {ad}')
-    yazi(yx + 0.36, y + 0.03, 1.45, rh - 0.06, [[(ad, 13, True, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Ürün {ad}')
-    yazi(yx + 1.82, y + 0.03, yw - 1.9, rh - 0.06, [[(bulgu, 11, False, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Bulgu {ad}')
-# lejant
-yazi(yx, 6.10, yw, 0.25, [[('● ', 10, False, GREEN, False), ('olumsuz etki yok    ', 10, False, GRAY, False),
-                            ('● ', 10, False, AMBER, False), ('ek test gerekli    ', 10, False, GRAY, False), ('● ', 10, False, GRI, False), ('değerlendirme sürüyor', 10, False, GRAY, False)]], ad='Lejant')
-# 3) sonuç ve sonraki adımlar
-alt = kutu(X0, 6.36, XW, 0.70, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Sonuç bandı', radius=0.12)
-yazi(X0 + 0.2, 6.39, XW - 0.4, 0.64,
+rh2, y0 = 0.42, 3.98
+for i, (renk, ad, kapsam, bulgu) in enumerate(urunler):
+    y = y0 + i * rh2
+    if i % 2 == 0: kutu(s2, X0, y, XW, rh2, fill=ZEBRA, ad=f'Satır zemini {i+1}')
+    kutu(s2, X0 + 0.12, y + 0.145, 0.13, 0.13, fill=renk, sekil=MSO_SHAPE.OVAL, ad=f'Durum {ad}')
+    yazi(s2, X0 + 0.36, y, 1.45, rh2, [[(ad, 13, True, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Ürün {ad}')
+    yazi(s2, X0 + 1.85, y, 1.75, rh2, [[(kapsam, 11, False, GRAY, True)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Kapsam {ad}')
+    yazi(s2, X0 + 3.62, y, XW - 3.70, rh2, [[(bulgu, 12, False, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Bulgu {ad}')
+yazi(s2, X0, y0 + 5 * rh2 + 0.02, XW, 0.25, [[('● ', 10, False, GREEN, False), ('olumsuz etki yok    ', 10, False, GRAY, False),
+     ('● ', 10, False, AMBER, False), ('ek test gerekli    ', 10, False, GRAY, False), ('● ', 10, False, GRI, False), ('değerlendirme sürüyor', 10, False, GRAY, False)]], ad='Lejant')
+kutu(s2, X0, 6.36, XW, 0.70, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Sonuç bandı', radius=0.12)
+yazi(s2, X0 + 0.2, 6.39, XW - 0.4, 0.64,
      [[('Sonuç: ', 12, True, NAVY, False), ('Yeni torbalar ön hidratasyona yol açmadı; bariyer revizyonu gerekmiyor. Groutart Rapid\'de karar yapışma testine bağlı.', 12, False, INK, False)],
       [('Sonraki adım: ', 12, True, NAVY, False), ('Groutart Rapid yapışma testinin tekrarı · torba su buharı geçirgenliği (WVTR) · iklim profiline göre SKT', 12, False, INK, False)]],
      anchor=MSO_ANCHOR.MIDDLE, ad='Sonuç metni')
-p.save(out)
-print('ok')
+p.save(out); print('ok')
