@@ -132,37 +132,45 @@ for i, (bas, det) in enumerate(plan):
     yazi(s1, x + 0.56, 6.37, bw - 0.64, 0.64, [[(bas, 13, True, INK, False)], [(det, 11, False, GRAY, False)]], anchor=MSO_ANCHOR.MIDDLE, ad='Plan metni ' + bas)
 
 # ======================= SAYFA 2: SONUÇLAR =======================
-baslik(s2, 'Sonuçlar: mikroyapı ve performans')
-bolum(s2, X0, 1.98, 'Öne çıkan sonuçlar')
-AMB = RGBColor(0xFB, 0xEE, 0xDC)
-tiles = [('3 / 3', 'üründe kuru harçta ön hidratasyon görülmedi', NAVY, WHITE, PALE),
-         ('+%82–95', 'İzolatex Plus 20 ve 30 µm\'de çatlak köprüleme', LIGHT, NAVY, GRAY),
-         ('−%21–25', 'Macunart\'ta 7 günlük betona yapışma', AMB, AMBER, GRAY),
-         ('Koptu', 'Groutart Rapid\'de 28 günlük yapışma karotları', AMB, AMBER, GRAY)]
-tw2 = (XW - 3 * 0.25) / 4
-for i, (sayi, acik, zemin, rs, ra) in enumerate(tiles):
-    x = X0 + i * (tw2 + 0.25)
-    kutu(s2, x, 2.34, tw2, 1.12, fill=zemin, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Sonuç kutusu ' + sayi, radius=0.08)
-    yazi(s2, x + 0.15, 2.40, tw2 - 0.30, 1.02, [[(sayi, 30, True, rs, False)], [(acik, 11, False, ra, False)]], ad='Sonuç kutusu metni ' + sayi)
-bolum(s2, X0, 3.52, 'Ürün bazında sonuçlar')
-urunler = [
- (GREEN, 'Technopool', 'XRD/FTIR + performans', 'Mikroyapıda Referans önde, performansta fark yok: 28 günlük kuru çekme 1,88 / 1,96 / 1,77 N/mm² (Ref / 12 / 20 µm); açık zaman ve esneklik aynı.'),
- (GREEN, 'İzolatex Plus', 'XRD/FTIR + performans', 'Ön hidratasyon yok. 7 günlük yapışma 20–30 µm\'de %14–16 düşük, 28. günde fark yok. Kuru ve ıslak çekme aynı; çatlak köprüleme 20–30 µm\'de belirgin yüksek.'),
- (AMBER, 'Macunart', 'XRD/FTIR + performans', 'Ön hidratasyon yok. 28 günlük basınç %8–13, eğilme %11–22 yüksek; betona yapışma 7. günde %21–25, 28. günde %5–22 düşük (en düşük 12 µm).'),
- (AMBER, 'Groutart Rapid', 'XRD/FTIR + performans', 'Basınç ≥ Referans; 7 günlük eğilme 20–30 µm\'de %24–27 yüksek, kılcal su emme %20 düşük. 28 günlük betona yapışma ölçülemedi (karotlar koptu).'),
- (GRI, 'Mastar 10', 'Referans yok', '30 µm en iyi: son priz 150 dk (12 µm\'de 240 dk), aşınma kaybı 234 mm³ (12 µm\'de 409 mm³). 28 günlük basınç 14–15 N/mm², fark saçılım içinde.'),
+baslik(s2, 'Sonuçlar: 2 yıllık depolama simülasyonu sonrası')
+yazi(s2, X0, 1.95, XW, 0.36, [[('Soru: ', 13, True, NAVY, False), ('Yeni torbada 2 yıl bekleyen ürün, mevcut Kalekim ambalajındaki (Referans) ürün kadar iyi mi?', 13, False, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad='Soru')
+YES = RGBColor(0xE3, 0xF1, 0xE4); EQ = RGBColor(0xE6, 0xEC, 0xF3); LOW = RGBColor(0xFB, 0xEE, 0xDC); NA = RGBColor(0xF1, 0xF2, 0xF4)
+ST = {'iyi': (YES, GREEN), 'esit': (EQ, NAVY), 'dusuk': (LOW, AMBER), 'yok': (NA, GRI)}
+cols = [('Ürün', 1.75), ('Ön hidratasyon (XRD/FTIR)', 1.80), ('Dayanım', 1.80), ('Yapışma', 1.80), ('Öne çıkan', 2.50)]
+xs = [X0]
+for _, w in cols[:-1]: xs.append(xs[-1] + w)
+hy, rh = 2.42, 0.66
+kutu(s2, X0, hy, XW, 0.34, fill=NAVY, ad='Tablo başlığı')
+for (t, w), x in zip(cols, xs):
+    yazi(s2, x + 0.12, hy, w - 0.15, 0.34, [[(t, 11, True, WHITE, False)]], anchor=MSO_ANCHOR.MIDDLE, ad='Başlık ' + t)
+def hucre(x, w, y, durum, etiket, detay, ad):
+    if durum:
+        zem, renk = ST[durum]
+        kutu(s2, x + 0.10, y + 0.09, w - 0.25, 0.26, fill=zem, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Etiket ' + ad, radius=0.5)
+        yazi(s2, x + 0.10, y + 0.09, w - 0.25, 0.26, [[(etiket, 11, True, renk, False)]], align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, ad='Etiket metni ' + ad)
+        yazi(s2, x + 0.10, y + 0.37, w - 0.15, 0.27, [[(detay, 9, False, GRAY, False)]], align=PP_ALIGN.CENTER, ad='Detay ' + ad)
+    else:
+        yazi(s2, x + 0.10, y, w - 0.15, rh, [[(etiket, 10, False, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad='Hücre ' + ad)
+satirlar = [
+ ('Technopool', 'yapıştırıcı', GREEN, [('iyi', 'Yok', 'kuru harç'), ('esit', 'Referansla aynı', 'kuru, ıslak, sıcak çekme'), ('esit', 'Referansla aynı', 'açık zaman sonrası'), (None, 'Esneklik ve açık zaman Referansla aynı', '')]),
+ ('İzolatex Plus', 'su yalıtım harcı', GREEN, [('iyi', 'Yok', 'kuru harç'), ('esit', 'Referansla aynı', 'kuru ve ıslak çekme'), ('esit', 'Referansla aynı', '28. gün (7. günde altında)'), ('iyi', 'Referanstan iyi', 'çatlak köprüleme')]),
+ ('Macunart', 'yüzey macunu', AMBER, [('iyi', 'Yok', 'kuru harç'), ('iyi', 'Referanstan iyi', 'basınç ve eğilme'), ('dusuk', 'Referansın altında', '7. ve 28. gün'), (None, 'İşlenebilirlik Referansla aynı', '')]),
+ ('Groutart Rapid', 'grout harcı', AMBER, [(None, '20 µm en dengeli', ''), ('iyi', 'Aynı ya da iyi', 'basınç ve eğilme'), ('dusuk', 'Referansın altında', '28. günde karotlar koptu'), ('iyi', 'Referanstan iyi', 'daha az su emme')]),
+ ('Mastar 10', 'Referans yok', GRI, [(None, '30 µm en dengeli', ''), (None, 'Torbalar arasında fark yok', ''), (None, 'Test edilmedi', ''), (None, '30 µm\'de priz daha kısa, aşınma daha düşük', '')]),
 ]
-rh2, y0 = 0.48, 3.88
-for i, (renk, ad, kapsam, bulgu) in enumerate(urunler):
-    y = y0 + i * rh2
-    if i % 2 == 0: kutu(s2, X0, y, XW, rh2, fill=ZEBRA, ad=f'Satır zemini {i+1}')
-    kutu(s2, X0 + 0.12, y + 0.175, 0.13, 0.13, fill=renk, sekil=MSO_SHAPE.OVAL, ad=f'Durum {ad}')
-    yazi(s2, X0 + 0.36, y, 1.75, rh2, [[(ad, 13, True, INK, False)], [(kapsam, 10, False, GRAY, True)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Ürün {ad}')
-    yazi(s2, X0 + 2.15, y, XW - 2.25, rh2, [[(bulgu, 11, False, INK, False)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Bulgu {ad}')
-yazi(s2, X0, y0 + 5 * rh2 + 0.02, XW, 0.25, [[('● ', 10, False, GREEN, False), ('olumsuz etki yok    ', 10, False, GRAY, False),
-     ('● ', 10, False, AMBER, False), ('betona yapışma Referansın altında    ', 10, False, GRAY, False), ('● ', 10, False, GRI, False), ('Referans ambalaj test edilmedi, torbalar kendi aralarında karşılaştırıldı', 10, False, GRAY, False)]], ad='Lejant')
-kutu(s2, X0, 6.58, XW, 0.50, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Genel sonuç bandı', radius=0.2)
-yazi(s2, X0 + 0.2, 6.58, XW - 0.4, 0.50,
-     [[('Genel sonuç: ', 11, True, NAVY, False), ('Yeni torbalar ön hidratasyona yol açmadı ve dayanımı düşürmedi. Olumsuz yön betona yapışmada görüldü: Groutart Rapid ve Macunart\'ta yapışma Referansın altında kaldı.', 11, False, INK, False)]],
+y0 = hy + 0.34
+for i, (ad, tur, renk, hucreler) in enumerate(satirlar):
+    y = y0 + i * rh
+    if i % 2 == 1: kutu(s2, X0, y, XW, rh, fill=ZEBRA, ad=f'Satır zemini {i+1}')
+    kutu(s2, X0 + 0.12, y + rh / 2 - 0.065, 0.13, 0.13, fill=renk, sekil=MSO_SHAPE.OVAL, ad=f'Durum {ad}')
+    yazi(s2, X0 + 0.34, y, cols[0][1] - 0.36, rh, [[(ad, 13, True, INK, False)], [(tur, 10, False, GRAY, True)]], anchor=MSO_ANCHOR.MIDDLE, ad=f'Ürün {ad}')
+    for j, (durum, et, det) in enumerate(hucreler):
+        hucre(xs[j + 1], cols[j + 1][1], y, durum, et, det, f'{ad} {j}')
+yl = y0 + 5 * rh + 0.04
+yazi(s2, X0, yl, XW, 0.25, [[('● ', 10, False, GREEN, False), ('olumsuz etki yok    ', 10, False, GRAY, False),
+     ('● ', 10, False, AMBER, False), ('yapışma Referansın altında, test tekrarlanacak    ', 10, False, GRAY, False), ('● ', 10, False, GRI, False), ('Referans ambalaj yok, torbalar kendi aralarında karşılaştırıldı', 10, False, GRAY, False)]], ad='Lejant')
+kutu(s2, X0, 6.52, XW, 0.56, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Genel sonuç bandı', radius=0.2)
+yazi(s2, X0 + 0.2, 6.52, XW - 0.4, 0.56,
+     [[('Cevap: ', 12, True, NAVY, False), ('Büyük ölçüde evet. Yeni torbalar ön hidratasyona yol açmadı, dayanım Referansla aynı ya da daha iyi. Tek zayıf nokta Groutart Rapid ve Macunart\'ta betona yapışma.', 12, False, INK, False)]],
      anchor=MSO_ANCHOR.MIDDLE, ad='Genel sonuç metni')
 p.save(out); print('ok')
