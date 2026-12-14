@@ -24,6 +24,7 @@ Her oturum sonunda güncellenir. En yeni kayıt en üstte.
 ## Oturum kayıtları
 
 ### 2026-12-14
+- İnovasyon Günleri Aralık 2026 şablonundaki MAKALE slaytı biçiminde C-S-H slaytı: `sunumlar/CSH_Inovasyon_Gunleri_Slayt.pptx` (betik `scripts/csh-inovasyon-slayt.py`; kaynak şablon repoda yok, 31 MB). Makale numarası (17), strateji ve odak alanı öğrenciden teyit edilecek.
 - C-S-H (yumurta kabuğu) çalışması için "Devam Eden Projeler" biçiminde tek sayfalık özet slayt: `sunumlar/CSH_Calismasi_Ozet_Slayt.pptx` (üretici betik `scripts/csh-ozet-slayt.py`). Bulgular sütununda yalnızca ticari C-S-H ön çalışmasının rapordaki sonuçları ve mevcut durum var; yumurta kabuğu C-S-H sonucu yok.
 
 ### 2026-12-03
