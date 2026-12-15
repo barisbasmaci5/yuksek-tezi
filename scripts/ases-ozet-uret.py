@@ -31,6 +31,7 @@ def run(rpr,t,sup=False,it=False):
 def para(pp,body,brk=False):
     pp=re.sub(r'<w:spacing [^>]*/>','<w:spacing w:after="120" w:before="120" w:line="240" w:lineRule="auto"/>',pp,count=1)
     if brk: pp=pp.replace('<w:pageBreakBefore w:val="0"/>','<w:pageBreakBefore w:val="1"/>')
+    else: pp=pp.replace('<w:pageBreakBefore w:val="1"/>','<w:pageBreakBefore w:val="0"/>').replace('<w:pageBreakBefore/>','')
     return '<w:p>'+pp+body+'</w:p>'
 def block(t,a,f,h,ab,k,title,affs,head,abs_,kwl,kw,fund,brk=False):
     o=[para(ppr(ps[t]),run(rprs(ps[t])[0],title),brk)]
@@ -46,8 +47,9 @@ def block(t,a,f,h,ab,k,title,affs,head,abs_,kwl,kw,fund,brk=False):
     Rk=rprs(ps[k]); o.append(para(ppr(ps[k]),run(Rk[0],kwl)+run(Rk[1],kw)))
     o.append(para(ppr(ps[ab]),run(Rb,fund,it=True)))
     return o
-P=block(0,2,4,7,8,10,TR_TITLE,TR_AFF,"Özet",TR_ABS,"Anahtar kelimeler: ",TR_KW,TR_FUND)
-P+=block(34,36,38,41,42,44,EN_TITLE,EN_AFF,"Abstract",EN_ABS,"Keywords: ",EN_KW,EN_FUND,brk=True)
+EN_ONLY=len(sys.argv)>4 and sys.argv[4]=='en'  # 4. argüman 'en' ise yalnızca İngilizce özet
+P=[] if EN_ONLY else block(0,2,4,7,8,10,TR_TITLE,TR_AFF,"Özet",TR_ABS,"Anahtar kelimeler: ",TR_KW,TR_FUND)
+P+=block(34,36,38,41,42,44,EN_TITLE,EN_AFF,"Abstract",EN_ABS,"Keywords: ",EN_KW,EN_FUND,brk=not EN_ONLY)
 open(p,'w',encoding='utf8').write(head+''.join(P)+sect)
 if os.path.exists(out): os.remove(out)
 z=zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED)
