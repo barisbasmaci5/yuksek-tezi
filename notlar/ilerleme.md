@@ -24,6 +24,7 @@ Her oturum sonunda güncellenir. En yeni kayıt en üstte.
 ## Oturum kayıtları
 
 ### 2026-12-15
+- Başlık 4 seçildi; ASES şablonunda TR (209) + EN (252 kelime) özet: `konferans/ases-2026-saf-cao/barisbasmaci-ases2026-ps1.docx`. Hangi ASES kongresi ve son tarih sorulacak.
 - Öğrenci ve danışman kararı: yeni özette yumurta kabuğu geçmeyecek (makale için kaynak açık bırakılıyor); saf CaO + amorf silika, oda sıcaklığı sentezi; yalnızca üretim yöntemi, test yöntemi yok. `konferans/saf-cao-csh-ozet.md` (EN + TR özet, 5 başlık önerisi).
 
 ### 2026-12-14
