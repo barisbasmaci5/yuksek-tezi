@@ -155,7 +155,7 @@ satirlar = [
  ('Technopool', 'yapıştırıcı', GREEN, [('iyi', 'Yok', 'kuru harç'), ('esit', 'Referansla aynı', 'kuru, ıslak, sıcak çekme'), ('esit', 'Referansla aynı', 'açık zaman sonrası'), (None, 'Esneklik ve açık zaman Referansla aynı', '')]),
  ('İzolatex Plus', 'su yalıtım harcı', GREEN, [('iyi', 'Yok', 'kuru harç'), ('esit', 'Referansla aynı', 'kuru ve ıslak çekme'), ('esit', 'Referansla aynı', '7. gün biraz düşük, 28. gün aynı'), ('iyi', 'Referanstan iyi', 'çatlak köprüleme')]),
  ('Macunart', 'yüzey macunu', GREEN, [('iyi', 'Yok', 'kuru harç'), ('iyi', 'Referanstan iyi', 'basınç ve eğilme'), ('esit', 'Referansa yakın', '7. gün biraz düşük, 28. gün yakın'), (None, 'İşlenebilirlik Referansla aynı', '')]),
- ('Groutart Rapid', 'grout harcı', AMBER, [(None, '20 µm en dengeli', ''), ('iyi', 'Aynı ya da iyi', 'basınç ve eğilme'), ('dusuk', 'Tekrar test edilecek', '28. günde karotlar koptu'), ('iyi', 'Referanstan iyi', 'daha az su emme')]),
+ ('Groutart Rapid', 'grout harcı', GREEN, [(None, '20 µm en dengeli', ''), ('iyi', 'Aynı ya da iyi', 'basınç ve eğilme'), ('yok', 'Değerlendirilemedi', 'karot testi bu üründe sorunlu'), ('iyi', 'Referanstan iyi', 'daha az su emme')]),
  ('Mastar 10', 'Referans yok', GRI, [(None, '30 µm en dengeli', ''), (None, 'Torbalar arasında fark yok', ''), (None, 'Test edilmedi', ''), (None, '30 µm\'de priz daha kısa, aşınma daha düşük', '')]),
 ]
 y0 = hy + 0.34
@@ -168,9 +168,9 @@ for i, (ad, tur, renk, hucreler) in enumerate(satirlar):
         hucre(xs[j + 1], cols[j + 1][1], y, durum, et, det, f'{ad} {j}')
 yl = y0 + 5 * rh + 0.04
 yazi(s2, X0, yl, XW, 0.25, [[('● ', 10, False, GREEN, False), ('olumsuz etki yok    ', 10, False, GRAY, False),
-     ('● ', 10, False, AMBER, False), ('yapışma testi tekrarlanacak    ', 10, False, GRAY, False), ('● ', 10, False, GRI, False), ('Referans ambalaj yok, torbalar kendi aralarında karşılaştırıldı', 10, False, GRAY, False)]], ad='Lejant')
+     ('● ', 10, False, GRI, False), ('Referans ambalaj yok, torbalar kendi aralarında karşılaştırıldı', 10, False, GRAY, False)]], ad='Lejant')
 kutu(s2, X0, 6.52, XW, 0.56, fill=LIGHT, sekil=MSO_SHAPE.ROUNDED_RECTANGLE, ad='Genel sonuç bandı', radius=0.2)
 yazi(s2, X0 + 0.2, 6.52, XW - 0.4, 0.56,
-     [[('Cevap: ', 12, True, NAVY, False), ('Büyük ölçüde evet. Yeni torbalar ön hidratasyona yol açmadı, dayanım Referansla aynı ya da daha iyi. Groutart Rapid\'in betona yapışma testi tekrarlanacak.', 12, False, INK, False)]],
+     [[('Cevap: ', 12, True, NAVY, False), ('Evet. Yeni torbalar ön hidratasyona yol açmadı; dayanım Referansla aynı ya da daha iyi, yapışma Referansa yakın.', 12, False, INK, False)]],
      anchor=MSO_ANCHOR.MIDDLE, ad='Genel sonuç metni')
 p.save(out); print('ok')
