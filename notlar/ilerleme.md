@@ -24,6 +24,7 @@ Her oturum sonunda güncellenir. En yeni kayıt en üstte.
 ## Oturum kayıtları
 
 ### 2026-12-15
+- Kongre belli oldu: ASES VI. Uluslararası Fırat Bilimsel Araştırmalar Kongresi (25–27.12.2026, Elazığ; son özet 15.12.2026). Şablon aynı. Öğrenci teyidi: 100 mL su; özette yalnızca reçetedeki miktarlar anlatılacak → 0,8–1,6 / 24–72 sa cümlesi çıkarıldı (TR 254, EN 301 kelime).
 - Öğrencinin el yazısı sentez reçetesi özete işlendi (TR 266, EN 312 kelime): 4,21 g CaO + suda 30 dk karıştırma (oda sıc.), 3 g fumed silika hızlı karıştırmayla, +2 sa karıştırma, kapalı kapta 40 °C 24 sa, süzme, DI su ile 3× yıkama, 60 °C etüvde 24 sa kurutma. Ca/Si = 0,0751/0,0499 ≈ 1,50 (hesaplandı). 40 °C nedeniyle başlık "ortam koşulları" → "düşük sıcaklıkta / mild conditions". Açık: reçetedeki "100 ml" su hacmi mi; Ca/Si 0,8–1,6 ve 24–72 sa hâlâ değiştiriliyor mu.
 - Başlık 4 seçildi; ASES şablonunda TR (209) + EN (252 kelime) özet: `konferans/ases-2026-saf-cao/barisbasmaci-ases2026-ps1.docx`. Hangi ASES kongresi ve son tarih sorulacak.
 - Öğrenci ve danışman kararı: yeni özette yumurta kabuğu geçmeyecek (makale için kaynak açık bırakılıyor); saf CaO + amorf silika, oda sıcaklığı sentezi; yalnızca üretim yöntemi, test yöntemi yok. `konferans/saf-cao-csh-ozet.md` (EN + TR özet, 5 başlık önerisi).
