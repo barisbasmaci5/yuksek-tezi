@@ -1,8 +1,8 @@
 import re,sys,zipfile,os,shutil
 tpl,out=sys.argv[1],sys.argv[2]
 X=lambda s:s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
-TR_TITLE="KALSİYUM OKSİT VE AMORF SİLİKANIN ORTAM KOŞULLARINDA TEPKİMESİYLE DOĞRUDAN KALSİYUM SİLİKAT HİDRAT SENTEZİ"
-EN_TITLE="DIRECT SYNTHESIS OF CALCIUM SILICATE HYDRATE THROUGH THE REACTION OF CALCIUM OXIDE AND AMORPHOUS SILICA UNDER AMBIENT CONDITIONS"
+TR_TITLE="KALSİYUM OKSİT VE AMORF SİLİKANIN DÜŞÜK SICAKLIKTA TEPKİMESİYLE DOĞRUDAN KALSİYUM SİLİKAT HİDRAT SENTEZİ"
+EN_TITLE="DIRECT SYNTHESIS OF CALCIUM SILICATE HYDRATE THROUGH THE REACTION OF CALCIUM OXIDE AND AMORPHOUS SILICA UNDER MILD CONDITIONS"
 AUTH=["Barış BASMACI","Müge SARI YILMAZ","Nevin KARAMAHMUT MERMER"]
 TR_AFF=["Yüksek Lisans Öğrencisi, Yıldız Teknik Üniversitesi, Fen Bilimleri Enstitüsü, Kimya Mühendisliği, barisbasmaci@gmail.com, ORCID: 0009-0007-6932-1581",
 "Prof. Dr., Yıldız Teknik Üniversitesi, Kimya-Metalurji Fakültesi, Kimya Mühendisliği, mugesari@yildiz.edu.tr, ORCID: 0000-0003-0441-7586",
