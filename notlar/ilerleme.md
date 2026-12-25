@@ -5,7 +5,7 @@ Her oturum sonunda güncellenir. En yeni kayıt en üstte.
 ## Açık işler
 
 - [ ] ASES 2026 posteri: YTÜ ve sempozyum logolarını ekle (`konferans/poster/poster_uret.py` içindeki logo kutuları)
-- [ ] Poster: numune kimliği, yaşlandırma süresi ve FTIR ölçüm modu (ATR?) öğrenciden teyit edilecek
+- [ ] Poster: numune kimliği öğrenciden teyit edilecek (yaşlandırma 1 gün, FTIR ATR — teyit edildi)
 - [ ] Poster: Bulgular/Tartışma yorumları öğrenci ve danışman tarafından onaylanacak
 
 - [ ] Konferans özeti: verileri `veriler/` klasörüne, konferans şablonunu `konferans/` klasörüne yükle
