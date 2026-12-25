@@ -74,7 +74,7 @@ body{font-family:"Times New Roman","Liberation Serif",Times,serif;color:#111;fon
 .frame{position:absolute;inset:8mm;border:5mm solid #1f4a2e;padding:10mm 16mm;display:flex;flex-direction:column}
 header{display:grid;grid-template-columns:95mm 1fr 95mm;align-items:start;gap:10mm;border-bottom:2.5mm solid #1f4a2e;padding-bottom:7mm}
 .logos{display:flex;flex-direction:column;gap:6mm}
-.logo{border:1.2mm dashed #9aa;height:45mm;display:flex;align-items:center;justify-content:center;color:#889;font-size:24pt;text-align:center;border-radius:3mm}
+.logo{height:80mm;display:flex;align-items:center;justify-content:center;color:#889;font-size:24pt;text-align:center;border-radius:3mm}
 .logo img{max-width:100%;max-height:100%}
 .ttl{text-align:center}
 h1{font-size:54pt;line-height:1.1;color:#1f4a2e;margin-bottom:5mm}
@@ -105,11 +105,11 @@ def build(lg):
     li=lambda xs:"<ul>"+"".join(f"<li>{x}</li>" for x in xs)+"</ul>"
     aff="".join(f"<p><sup>{i+1}</sup> {a}</p>" for i,a in enumerate(d["aff"]))
     return f"""<!DOCTYPE html><html lang="{d['lang']}"><head><meta charset="utf-8"><title>ASES 2026 poster ({lg.upper()})</title><style>{CSS}</style></head><body><div class="frame">
-<header><div class="logos"><div class="logo">YTÜ<br>logo</div></div>
+<header><div class="logos"><div class="logo"><img src="ytu_logo.webp" alt="YTÜ"></div></div>
 <div class="ttl"><h1>{d['title']}</h1>
 <div class="au"><u><b>Barış BASMACI</b></u><sup>1</sup>, Müge SARI YILMAZ<sup>2*</sup>, Nevin KARAMAHMUT MERMER<sup>3</sup></div>
 <div class="af">{aff}</div></div>
-<div class="logos"><div class="logo">{'Sempozyum' if lg=='tr' else 'Symposium'}<br>logo</div></div></header>
+<div class="logos"><div class="logo"><img src="sempozyum_logo.jpg" alt="ASES"></div></div></header>
 <main><div>
 <section><h2>{h['intro']}</h2>{''.join(f'<p class="t">{x}</p>' for x in d['intro'])}</section>
 <section><h2>{h['mm']}</h2><div class="flow">{flow}</div></section>

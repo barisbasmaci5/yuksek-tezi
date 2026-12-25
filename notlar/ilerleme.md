@@ -4,7 +4,7 @@ Her oturum sonunda güncellenir. En yeni kayıt en üstte.
 
 ## Açık işler
 
-- [ ] ASES 2026 posteri: YTÜ ve sempozyum logolarını ekle (`konferans/poster/poster_uret.py` içindeki logo kutuları)
+- [x] ASES 2026 posteri: logolar eklendi; sunum metni `konferans/poster/sunum_metni.md`
 - [ ] Poster: numune kimliği öğrenciden teyit edilecek (yaşlandırma 1 gün, FTIR ATR — teyit edildi)
 - [ ] Poster: Bulgular/Tartışma yorumları öğrenci ve danışman tarafından onaylanacak
 
