@@ -1,6 +1,6 @@
 # ASES 2026 — Poster Sunum Metni (yaklaşık 8 dakika)
 
-> Okuma hızı: dakikada yaklaşık 130 kelime. Köşeli parantez içindeki notlar okunmaz; posterde neyi göstereceğinizi belirtir.
+> Yaklaşık 730 kelime; Türkçe sunumda dakikada ~95–100 kelimeyle, şekilleri gösterirken verilen aralarla birlikte ≈ 8 dakika. Köşeli parantez içindeki notlar okunmaz; posterde neyi göstereceğinizi belirtir.
 
 ---
 
